@@ -7,6 +7,7 @@
 //
 
 #import "WADemoCscViewController.h"
+#import "WADemoUtil.h"
 #import <WASdkIntf/WASdkIntf.h>
 #import <Toast/Toast.h>
 
@@ -42,7 +43,7 @@ BOOL vip;
 #pragma mark -- 初始化Bar
 - (void)initTitleViews:(NSString *)title
 {
-    CGRect rectStatus = [[UIApplication sharedApplication] statusBarFrame];
+    CGRect rectStatus = [WADemoUtil statusBarFrame];
     CGFloat heightStatus = rectStatus.size.width > rectStatus.size.height ? rectStatus.size.height : rectStatus.size.width;
     
     
@@ -98,7 +99,6 @@ BOOL vip;
         [button setTitleColor:[UIColor blackColor] forState:UIControlStateNormal];
         [button setTitleColor:[UIColor orangeColor] forState:UIControlStateSelected];
         button.titleLabel.adjustsFontSizeToFitWidth = YES;
-        [button setShowsTouchWhenHighlighted:YES];
         button.layer.masksToBounds = YES;
         button.layer.cornerRadius = 5;
         
@@ -237,14 +237,18 @@ BOOL changeLanguage= NO;
 }
 
 #pragma mark -- 旋转
-- (void)didRotateFromInterfaceOrientation:(UIInterfaceOrientation)fromInterfaceOrientation
+- (void)viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator
 {
-    for (UIView *view in self.view.subviews)
-    {
-        [view removeFromSuperview];
-    }
-    
-    [self initViews];
+    [super viewWillTransitionToSize:size withTransitionCoordinator:coordinator];
+    // didRotateFromInterfaceOrientation 已弃用，改在旋转动画完成后重建视图
+    __weak typeof(self) weakSelf = self;
+    [coordinator animateAlongsideTransition:nil completion:^(id<UIViewControllerTransitionCoordinatorContext> context) {
+        for (UIView *view in weakSelf.view.subviews)
+        {
+            [view removeFromSuperview];
+        }
+        [weakSelf initViews];
+    }];
 }
 
 - (void)didReceiveMemoryWarning {

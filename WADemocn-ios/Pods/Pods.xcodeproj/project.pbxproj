@@ -7,31 +7,33 @@
 	objects = {
 
 /* Begin PBXAggregateTarget section */
+		4471B03C73D56CB8ACAB2DC346CB3AFA /* WAGhgpImpl_CN */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 18E5A4FF268AFEB142D0B5F41F7954FC /* Build configuration list for PBXAggregateTarget "WAGhgpImpl_CN" */;
+			buildPhases = (
+				D8F85820CC63FAB94223044DA0BBE49F /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				9A106B1429E51CE7B7980C6CB1F48100 /* PBXTargetDependency */,
+				D5A8BA99EBFDFF0AA207EB6A3013935A /* PBXTargetDependency */,
+			);
+			name = WAGhgpImpl_CN;
+		};
 		5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 7519C2C73ED3B132ADCDBC16F7D61203 /* Build configuration list for PBXAggregateTarget "WASdkIntf_CN" */;
+			buildConfigurationList = 9EE6C4CAAD9F07FDC85A930B271B2698 /* Build configuration list for PBXAggregateTarget "WASdkIntf_CN" */;
 			buildPhases = (
+				62D6BE16CA20302EC56B06EFC8DA1CF8 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
 			);
 			name = WASdkIntf_CN;
 		};
-		620F337E709BADFF89171F70E91C3E63 /* WAApwImpl_CN */ = {
-			isa = PBXAggregateTarget;
-			buildConfigurationList = 3E6D63D998ACA1576FD81DB4A339A4B1 /* Build configuration list for PBXAggregateTarget "WAApwImpl_CN" */;
-			buildPhases = (
-			);
-			dependencies = (
-				B62C82E5008694D1FF786CB681DB8B2B /* PBXTargetDependency */,
-				15CD359286B68C4AF9FEAB04B9460F43 /* PBXTargetDependency */,
-			);
-			name = WAApwImpl_CN;
-		};
 		66C470B1A3558E99C66F7E3BA69030F1 /* WAQQImpl_CN */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = E7BC90B90193D0DD53D63EAD3180BB19 /* Build configuration list for PBXAggregateTarget "WAQQImpl_CN" */;
+			buildConfigurationList = 620B4F48CF676B7894ABF0F8A9248F6D /* Build configuration list for PBXAggregateTarget "WAQQImpl_CN" */;
 			buildPhases = (
-				B15A97D749BFF0AF392386E19268DA0B /* [CP] Copy XCFrameworks */,
+				D7FC9679AC95C7363FC041F0C3655797 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
 			);
@@ -39,267 +41,243 @@
 		};
 		6943F619B4728F2E2269F37A7D4A31B8 /* WAWechatImpl_CN */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 853E6A9A11B8A5CD9781787E6777F094 /* Build configuration list for PBXAggregateTarget "WAWechatImpl_CN" */;
+			buildConfigurationList = AAB98D2CD3BB47BAA7AC17D4E671772C /* Build configuration list for PBXAggregateTarget "WAWechatImpl_CN" */;
 			buildPhases = (
+				33EF3A81C6A0B851783F9FF480629627 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				6394BA82FE774C57272671960F980D07 /* PBXTargetDependency */,
-				3BF5AA66FE3C302701DE5DE7CAE15F7E /* PBXTargetDependency */,
+				94BEF3D9A4F6699F25C04AB3A08631AE /* PBXTargetDependency */,
+				6172FABFFDBB7FA9F9592E5E6F427781 /* PBXTargetDependency */,
 			);
 			name = WAWechatImpl_CN;
 		};
-		69C16EE09CDE7732C3EA907532F02055 /* WAWebPayImpl_CN */ = {
-			isa = PBXAggregateTarget;
-			buildConfigurationList = 45125737C6E821B1BC7A15876CC15762 /* Build configuration list for PBXAggregateTarget "WAWebPayImpl_CN" */;
-			buildPhases = (
-			);
-			dependencies = (
-				DA12A5F1C0E240D0B141F8B2F041AE4D /* PBXTargetDependency */,
-				CE266A23E36CFCDDF148CC2D4896F712 /* PBXTargetDependency */,
-			);
-			name = WAWebPayImpl_CN;
-		};
 		726C579FAD35745BF2197D05DEACB2AB /* WAAiHelpImpl_CN */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 2A7C53BCF05D2A61125F73E6B0E26E17 /* Build configuration list for PBXAggregateTarget "WAAiHelpImpl_CN" */;
+			buildConfigurationList = 620B8574E0F943A2612574FFDCE2D768 /* Build configuration list for PBXAggregateTarget "WAAiHelpImpl_CN" */;
 			buildPhases = (
+				108291BDEF70D12BF4945A52301ACC24 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				A512A4A7883240058268ACA40591496D /* PBXTargetDependency */,
-				BA642D64E020121D0D877F55E167E541 /* PBXTargetDependency */,
+				EB98F95ABC84C4D34BDF8F521E3BC94E /* PBXTargetDependency */,
+				55121FC224456FAB07AD04E253A6AEEA /* PBXTargetDependency */,
 			);
 			name = WAAiHelpImpl_CN;
 		};
+		98A68C7E595A30A4EB610DC992C2F0D6 /* WAApV2Impl_CN */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = A62B095BACDCBDC6BCC92AE66B45D8D8 /* Build configuration list for PBXAggregateTarget "WAApV2Impl_CN" */;
+			buildPhases = (
+				D318B79C348E2CE88A1D4AD482B9475D /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				64D6091C5BBE447E83403526576FFFFF /* PBXTargetDependency */,
+				D6EF45FC63072BF0F4CC525A65723CB5 /* PBXTargetDependency */,
+			);
+			name = WAApV2Impl_CN;
+		};
 		B214E7BF290498102642CCE31204E0E5 /* WASdkImpl_CN */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 9D139245540212588450B9C08925708A /* Build configuration list for PBXAggregateTarget "WASdkImpl_CN" */;
+			buildConfigurationList = 8C50F646E92427EE5645B8EA6681EF4B /* Build configuration list for PBXAggregateTarget "WASdkImpl_CN" */;
 			buildPhases = (
-				D5C9345A905F0A457362570F401E3416 /* [CP] Copy XCFrameworks */,
+				D1D03FCA384550FBDABAE4FB75FE12AA /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				CECAA29022A7724B1A68D4B4197F6D7F /* PBXTargetDependency */,
+				4DA809A993CECE9CAAEF21D5ADDE80C5 /* PBXTargetDependency */,
 			);
 			name = WASdkImpl_CN;
-		};
-		EFC8232C0D53668D015C8A22E0A2F3A5 /* WAApImpl_CN */ = {
-			isa = PBXAggregateTarget;
-			buildConfigurationList = 773CD96FE974472456FEAEDBA7610D52 /* Build configuration list for PBXAggregateTarget "WAApImpl_CN" */;
-			buildPhases = (
-			);
-			dependencies = (
-				4214303A454A3B2CB306E0AB9E019806 /* PBXTargetDependency */,
-				37A75CF8F11F6BD81992760B10D08A56 /* PBXTargetDependency */,
-			);
-			name = WAApImpl_CN;
 		};
 /* End PBXAggregateTarget section */
 
 /* Begin PBXBuildFile section */
-		FA98A80BA351937FD2BE04AD20611C3D /* Pods-WADemocn-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 67060072EF0FD8024C72EA144BE771D9 /* Pods-WADemocn-dummy.m */; };
+		FE556F562EFEC9162886B22C8BC18F4C /* Pods-WADemocn-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 67060072EF0FD8024C72EA144BE771D9 /* Pods-WADemocn-dummy.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		15ED8C770D7D4ECE7FAB114B65C5AA61 /* PBXContainerItemProxy */ = {
+		165A7DC6CAE4CB38A1D11ABCF39D8760 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 5A98CACB3CEB6F66511A8468FF0057C7;
 			remoteInfo = WASdkIntf_CN;
 		};
-		1C22BCAC3250CCF4BB36C7388B5E16A8 /* PBXContainerItemProxy */ = {
+		1EC475417B6DBA8E47571B4DD6104500 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 69C16EE09CDE7732C3EA907532F02055;
-			remoteInfo = WAWebPayImpl_CN;
+			remoteGlobalIDString = B214E7BF290498102642CCE31204E0E5;
+			remoteInfo = WASdkImpl_CN;
 		};
-		2ABAC6DF2D7581BCC1D5A7028FCAE6CA /* PBXContainerItemProxy */ = {
+		1EFD95BD7C040A9ABA427F9030795C1D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 66C470B1A3558E99C66F7E3BA69030F1;
 			remoteInfo = WAQQImpl_CN;
 		};
-		4814BD047A41B10F000A6DE4B638F676 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = B214E7BF290498102642CCE31204E0E5;
-			remoteInfo = WASdkImpl_CN;
-		};
-		48CD95E24991FC86DBE40807F91856EB /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = B214E7BF290498102642CCE31204E0E5;
-			remoteInfo = WASdkImpl_CN;
-		};
-		5760FDDCF3FEF0D6BF44B45112ABC7E9 /* PBXContainerItemProxy */ = {
+		4145536A9C5F220EA8086EA97CD581AC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 5A98CACB3CEB6F66511A8468FF0057C7;
 			remoteInfo = WASdkIntf_CN;
 		};
-		6C2E9375CDE0F9A22DEE6641A8621258 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 726C579FAD35745BF2197D05DEACB2AB;
-			remoteInfo = WAAiHelpImpl_CN;
-		};
-		6D81F5B650A5E00267F54E185C0F5AFE /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 5A98CACB3CEB6F66511A8468FF0057C7;
-			remoteInfo = WASdkIntf_CN;
-		};
-		81B3D16817707B2931BBCD8195EC65D5 /* PBXContainerItemProxy */ = {
+		4324DA8E56B63402853285FD69BDA116 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = B214E7BF290498102642CCE31204E0E5;
 			remoteInfo = WASdkImpl_CN;
 		};
-		9FDCC75DB87F9D3280BD8E170B204C4C /* PBXContainerItemProxy */ = {
+		43C7EFD70E3D9FD4C0D51179D5B66063 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5A98CACB3CEB6F66511A8468FF0057C7;
+			remoteInfo = WASdkIntf_CN;
+		};
+		54610BC9392890B86FAD7684A3BEF049 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B214E7BF290498102642CCE31204E0E5;
+			remoteInfo = WASdkImpl_CN;
+		};
+		54AFCA9A6819CA95C0224E8BBAE85BFF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5A98CACB3CEB6F66511A8468FF0057C7;
+			remoteInfo = WASdkIntf_CN;
+		};
+		6F0E3F1E5D4AA30B88C427141984D88E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B214E7BF290498102642CCE31204E0E5;
+			remoteInfo = WASdkImpl_CN;
+		};
+		8B1E41520088335AB903613ABF196F7E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B214E7BF290498102642CCE31204E0E5;
+			remoteInfo = WASdkImpl_CN;
+		};
+		8B62912C6611E31808A0F0AC0DB44CD7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4471B03C73D56CB8ACAB2DC346CB3AFA;
+			remoteInfo = WAGhgpImpl_CN;
+		};
+		8C809A4D263C9ED16A25CA9D51302329 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5A98CACB3CEB6F66511A8468FF0057C7;
+			remoteInfo = WASdkIntf_CN;
+		};
+		A0AD7B04C7026C1C79DB44FB767E333D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 6943F619B4728F2E2269F37A7D4A31B8;
 			remoteInfo = WAWechatImpl_CN;
 		};
-		A7D46BAE721FA71336FDEB851B6FD0BF /* PBXContainerItemProxy */ = {
+		AB3E30A7AA61F025CC7CCC1CDF02038B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 726C579FAD35745BF2197D05DEACB2AB;
+			remoteInfo = WAAiHelpImpl_CN;
+		};
+		BC60755FF2D1372E0504ADA86BFDC7DE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 5A98CACB3CEB6F66511A8468FF0057C7;
 			remoteInfo = WASdkIntf_CN;
 		};
-		B9719C66C01212ADFC2664F4223B55AF /* PBXContainerItemProxy */ = {
+		DC2DB91EA027AD801642A151D5B05BED /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 620F337E709BADFF89171F70E91C3E63;
-			remoteInfo = WAApwImpl_CN;
-		};
-		BA2849368F89EC97E11C98B620AF361C /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 5A98CACB3CEB6F66511A8468FF0057C7;
-			remoteInfo = WASdkIntf_CN;
-		};
-		BEEBF71C6832727F9864E26C7948272A /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 5A98CACB3CEB6F66511A8468FF0057C7;
-			remoteInfo = WASdkIntf_CN;
-		};
-		C51CA103A4001EBB70987B141CE48571 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = B214E7BF290498102642CCE31204E0E5;
-			remoteInfo = WASdkImpl_CN;
-		};
-		C87DDA1F5A6789321CC6BD16BBE83D06 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = B214E7BF290498102642CCE31204E0E5;
-			remoteInfo = WASdkImpl_CN;
-		};
-		EC270E60C1362EE350B5B7BE9380ED7C /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = EFC8232C0D53668D015C8A22E0A2F3A5;
-			remoteInfo = WAApImpl_CN;
-		};
-		FCC61882DFA34DDA465CB89476D8D936 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 5A98CACB3CEB6F66511A8468FF0057C7;
-			remoteInfo = WASdkIntf_CN;
-		};
-		FF22B5ED74CF409330F3194670F0A891 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = B214E7BF290498102642CCE31204E0E5;
-			remoteInfo = WASdkImpl_CN;
+			remoteGlobalIDString = 98A68C7E595A30A4EB610DC992C2F0D6;
+			remoteInfo = WAApV2Impl_CN;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		01F1C30C3521C903C8EC061CD909D72E /* wa_sdk_impl_config_aihelp.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_aihelp.xml; path = config/wa_sdk_impl_config_aihelp.xml; sourceTree = "<group>"; };
-		02D9CD9097BE69CBF0548EC6DA4A786F /* pt-BR.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = "pt-BR.plist"; path = "localizable/pt-BR.plist"; sourceTree = "<group>"; };
-		0D00044C9F18D5CA6B30FB625DBE78EC /* WAApImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAApImpl_CN.release.xcconfig; sourceTree = "<group>"; };
-		0E3D9E24A630D28FE60CD0BBAC164444 /* wa_sdk.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = wa_sdk.plist; path = config/wa_sdk.plist; sourceTree = "<group>"; };
-		1EB5385309F62C7DEF8EBCEF6F705F86 /* AIHelpSupportSDK.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = AIHelpSupportSDK.bundle; path = res/AIHelpSupportSDK.bundle; sourceTree = "<group>"; };
-		2598BA0544BA095F9276C8228BD29E2E /* WAAIhelpImpl.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WAAIhelpImpl.framework; path = frameworks/WAAIhelpImpl.framework; sourceTree = "<group>"; };
-		2730FE237750D45A5416D53EC56068B5 /* WAApwImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAApwImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
-		2E25AE1BF6EA6060E9703EB128D0D1F5 /* WASdkImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WASdkImpl_CN.release.xcconfig; sourceTree = "<group>"; };
-		2E6C4F758BA73FF8D932F0BF3FFD1CFE /* WASDK-Resource.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = "WASDK-Resource.bundle"; path = "bundle/WASDK-Resource.bundle"; sourceTree = "<group>"; };
-		36EF3D87A69CA46ABC8411BD633F526F /* Toast.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Toast.framework; path = frameworks/Toast.framework; sourceTree = "<group>"; };
-		37C8FDE7825D54A6CE34F39CA8065DA9 /* wa_sdk_impl_config_wechat.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_wechat.xml; path = config/wa_sdk_impl_config_wechat.xml; sourceTree = "<group>"; };
-		3914AC0DB5CCD915622BDF00E5D90064 /* WAQQImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAQQImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
-		3CE3FC3603127801720443FEA1BCB60E /* WASdkImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WASdkImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
-		4299644805BEB0A9BBED51D326310081 /* TencentOpenApi_IOS_Bundle.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = TencentOpenApi_IOS_Bundle.bundle; path = bundle/TencentOpenApi_IOS_Bundle.bundle; sourceTree = "<group>"; };
-		438F0F1700005374B8ACB53899170DE2 /* WASdkIntf.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WASdkIntf.framework; path = frameworks/WASdkIntf.framework; sourceTree = "<group>"; };
+		0806226BE4EA95899304EFF818430953 /* wa_sdk_impl_config_aihelp.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_aihelp.xml; path = config/wa_sdk_impl_config_aihelp.xml; sourceTree = "<group>"; };
+		0B13812E411F43568281D466098A545F /* wa_sdk.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = wa_sdk.plist; path = config/wa_sdk.plist; sourceTree = "<group>"; };
+		0C0A7CF4EC2F510CDBD661B7D9821D44 /* WASDK-Resource.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = "WASDK-Resource.bundle"; path = "bundle/WASDK-Resource.bundle"; sourceTree = "<group>"; };
+		17E31D0ADFAA4D1F2E6D136C202E9F08 /* en.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = en.plist; path = localizable/en.plist; sourceTree = "<group>"; };
+		1A851319F37CABA43741C0A94CE97133 /* wa_sdk_impl_config_ghgp.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_ghgp.xml; path = config/wa_sdk_impl_config_ghgp.xml; sourceTree = "<group>"; };
+		1AFB1B1C7122AD89F231073895262E9C /* AFNetworking.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = AFNetworking.xcframework; path = frameworks/AFNetworking.xcframework; sourceTree = "<group>"; };
+		2A7D2398AA2B6FAF09460A5917C975E1 /* WAWechatImpl.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = WAWechatImpl.xcframework; path = frameworks/WAWechatImpl.xcframework; sourceTree = "<group>"; };
+		2F2BAE30323AA608910EE047F586E66C /* wa_sdk_impl_config_apple.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_apple.xml; path = config/wa_sdk_impl_config_apple.xml; sourceTree = "<group>"; };
+		33701114FC6B557F412DAD74E72E2BC6 /* WAAiHelpImpl_CN-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "WAAiHelpImpl_CN-xcframeworks.sh"; sourceTree = "<group>"; };
+		37152BAF23CF40FD640037AA4E7A8C76 /* WAAiHelpImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAAiHelpImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
+		3AAA34E9C183F693F35F6A6B55BDBA58 /* WAWechatImpl_CN-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "WAWechatImpl_CN-xcframeworks.sh"; sourceTree = "<group>"; };
+		3E0733929B25C496B18A210302350354 /* AIHelpSupportSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = AIHelpSupportSDK.xcframework; path = frameworks/AIHelpSupportSDK.xcframework; sourceTree = "<group>"; };
+		43D37CCBAD027D6F70EDFAB3BF09F2D9 /* WASdkIntf_CN-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "WASdkIntf_CN-xcframeworks.sh"; sourceTree = "<group>"; };
+		44CC9480A9AE901035BFF0594F7411A5 /* WAQQImpl_CN-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "WAQQImpl_CN-xcframeworks.sh"; sourceTree = "<group>"; };
 		487938EF84E52D301B8113640304C608 /* Pods-WADemocn-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-WADemocn-acknowledgements.markdown"; sourceTree = "<group>"; };
-		4C7DABD7CBB6828C171FF36326A6C98B /* wa_sdk_impl_config_apw.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_apw.xml; path = config/wa_sdk_impl_config_apw.xml; sourceTree = "<group>"; };
-		4F3A184358AFD17750B8D793FA3A6685 /* WAWebPayImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAWebPayImpl_CN.release.xcconfig; sourceTree = "<group>"; };
-		551EBA8698E9D21F1A4BA818990FDB49 /* WAApwImpl.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WAApwImpl.framework; path = frameworks/WAApwImpl.framework; sourceTree = "<group>"; };
+		4BAD377B789DF30716C41136C5A5BF2D /* WASdkIntf.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = WASdkIntf.xcframework; path = frameworks/WASdkIntf.xcframework; sourceTree = "<group>"; };
+		524E5BB6068406A14828209C0B119E0C /* WAAiHelpImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAAiHelpImpl_CN.release.xcconfig; sourceTree = "<group>"; };
 		577DB6157D0564EA058D52362D7DBC93 /* Pods-WADemocn.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-WADemocn.debug.xcconfig"; sourceTree = "<group>"; };
-		6361A9E110619352DAEB7F9C66F341EA /* Didomi.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = Didomi.xcframework; path = frameworks/Didomi.xcframework; sourceTree = "<group>"; };
-		64BC2BB7906AEA4B301C2838EA44452D /* MJRefresh.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MJRefresh.framework; path = frameworks/MJRefresh.framework; sourceTree = "<group>"; };
+		57D7B7DB51FA14E29838DDE8948F9E7A /* FMDB.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = FMDB.xcframework; path = frameworks/FMDB.xcframework; sourceTree = "<group>"; };
+		5F875E6A333F144C752FE96382A7FC7A /* WechatOpenSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = WechatOpenSDK.xcframework; path = frameworks/WechatOpenSDK.xcframework; sourceTree = "<group>"; };
+		63CF03DDCA2FB276F00659B942A3038D /* WASdkIntf_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WASdkIntf_CN.release.xcconfig; sourceTree = "<group>"; };
+		64ECB6486B8EA7FF38CDDBC734980DCA /* WAWechatImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAWechatImpl_CN.release.xcconfig; sourceTree = "<group>"; };
 		67060072EF0FD8024C72EA144BE771D9 /* Pods-WADemocn-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-WADemocn-dummy.m"; sourceTree = "<group>"; };
-		6AF8A591FB687B0724142AB0D296BDA5 /* WAWechatImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAWechatImpl_CN.release.xcconfig; sourceTree = "<group>"; };
-		719EE3D03CF55EA4B5E2B32D4BFF35B5 /* FMDB.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FMDB.framework; path = frameworks/FMDB.framework; sourceTree = "<group>"; };
-		72A52C675B6CD5B1DB49AB2978A573C5 /* wa_sdk_impl_config_apple.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_apple.xml; path = config/wa_sdk_impl_config_apple.xml; sourceTree = "<group>"; };
-		73A957FF29C330A2864ED4E196A6D461 /* wa_sdk_impl_config_qq.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_qq.xml; path = config/wa_sdk_impl_config_qq.xml; sourceTree = "<group>"; };
-		75A58A8A6BC8FA1F097C12CB4E50338F /* zh-Hans.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = "zh-Hans.plist"; path = "localizable/zh-Hans.plist"; sourceTree = "<group>"; };
-		8465FCA5D63C8EF2695E1BF331021FED /* WAWebPayImpl.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WAWebPayImpl.framework; path = frameworks/WAWebPayImpl.framework; sourceTree = "<group>"; };
-		85BBC81CC7BAE8FD9ADF35B69272C6C6 /* WAWechatImpl.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WAWechatImpl.framework; path = frameworks/WAWechatImpl.framework; sourceTree = "<group>"; };
-		8C5C877355FD452FF7ECFB1496E9ADE2 /* ru.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = ru.plist; path = localizable/ru.plist; sourceTree = "<group>"; };
-		93F1C9BAC87A35F938F557DB4110C07F /* WASdkImpl.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WASdkImpl.framework; path = frameworks/WASdkImpl.framework; sourceTree = "<group>"; };
+		67EB254469F30C08D552689BC3CD6745 /* WAQQImpl.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = WAQQImpl.xcframework; path = frameworks/WAQQImpl.xcframework; sourceTree = "<group>"; };
+		6D812DBC55FE404CCA2D554D5F394A2E /* WASdkImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WASdkImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
+		72545688BBBE4518D93E2CED55AEDAD0 /* WAAIhelpImpl.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = WAAIhelpImpl.xcframework; path = frameworks/WAAIhelpImpl.xcframework; sourceTree = "<group>"; };
+		7588BD7B8537B949F3430C50CC696DAC /* WAGhgpImpl_CN-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "WAGhgpImpl_CN-xcframeworks.sh"; sourceTree = "<group>"; };
+		782B8391BB44664D4FD61C3CA42DC89B /* id.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = id.plist; path = localizable/id.plist; sourceTree = "<group>"; };
+		7E4FCDFF4BFD97251D12D8B9E7274C06 /* TencentOpenAPI.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = TencentOpenAPI.xcframework; path = frameworks/TencentOpenAPI.xcframework; sourceTree = "<group>"; };
+		7E7425534300D1AB244C61E1D1567F6B /* WAGhgpImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAGhgpImpl_CN.release.xcconfig; sourceTree = "<group>"; };
+		866C5DC97AA1AB473AFE546650EDF18A /* wa_sdk_impl_config_qq.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_qq.xml; path = config/wa_sdk_impl_config_qq.xml; sourceTree = "<group>"; };
+		891909BC92F6493B514C6230E62D1E70 /* pt.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = pt.plist; path = localizable/pt.plist; sourceTree = "<group>"; };
+		8CE0AF2B2A238310BDBBB11D3F1B0069 /* WAGhgpImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAGhgpImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
+		8EEAD7F0F5860F6984A224DA5D2558FB /* WAQQImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAQQImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
 		96AD6C656F5609B011D52BA64DC4FFCD /* Pods-WADemocn-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-WADemocn-resources.sh"; sourceTree = "<group>"; };
-		9A2EA316FCB812AC8651BA62CA65BED0 /* AFNetworking.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AFNetworking.framework; path = frameworks/AFNetworking.framework; sourceTree = "<group>"; };
 		9BB0533CD6A6362B11636688360AA18A /* Pods-WADemocn */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Pods-WADemocn"; path = "libPods-WADemocn.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		9C8E02138B9796020CC218DBE6DCF1FD /* Pods-WADemocn-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-WADemocn-acknowledgements.plist"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		A0DEA2782D39FD39A6F573FCA43F1C30 /* WAQQImpl_CN-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "WAQQImpl_CN-xcframeworks.sh"; sourceTree = "<group>"; };
+		9DBA87521D48D30D6F9A7754AAE5B011 /* es.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = es.plist; path = localizable/es.plist; sourceTree = "<group>"; };
+		9E4B719037D03DE70554AF79C5669FC9 /* WAApV2Impl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAApV2Impl_CN.release.xcconfig; sourceTree = "<group>"; };
+		A27ED445C8B46ABAFC361A2AD4773AC0 /* wa_sdk_impl_config_wechat.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_wechat.xml; path = config/wa_sdk_impl_config_wechat.xml; sourceTree = "<group>"; };
 		A8DB141D6F6A33FEF524C670A444F4BC /* Pods-WADemocn.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-WADemocn.release.xcconfig"; sourceTree = "<group>"; };
-		AB500BC7A351EFF9227731B49949AD67 /* WAAiHelpImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAAiHelpImpl_CN.release.xcconfig; sourceTree = "<group>"; };
-		B089B03708F072EEF01FB427C6426FFE /* WAApImpl.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WAApImpl.framework; path = frameworks/WAApImpl.framework; sourceTree = "<group>"; };
-		B5AFF1B4EBA54A30F1BE774CEA9AFD0C /* en.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = en.plist; path = localizable/en.plist; sourceTree = "<group>"; };
+		A92915E5F7DF419BF6A57886FCA182D6 /* zh-Hans.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = "zh-Hans.plist"; path = "localizable/zh-Hans.plist"; sourceTree = "<group>"; };
+		ADC103AD9EA645FFEBD19FB477934354 /* WAApV2Impl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAApV2Impl_CN.debug.xcconfig; sourceTree = "<group>"; };
+		B180851A8D059AE0F90A70A6BBEC7175 /* Toast.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = Toast.xcframework; path = frameworks/Toast.xcframework; sourceTree = "<group>"; };
+		B2D4269BB40EACEE3D987E12A2C2EC8B /* zh-Hant.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = "zh-Hant.plist"; path = "localizable/zh-Hant.plist"; sourceTree = "<group>"; };
 		B6A7B07BC77E14B97AA9262CA3AC73C0 /* Pods-WADemocn-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-WADemocn-frameworks.sh"; sourceTree = "<group>"; };
-		C58865DF8C83C76405292BBB2E3AFBDA /* TencentOpenAPI.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = TencentOpenAPI.xcframework; path = frameworks/TencentOpenAPI.xcframework; sourceTree = "<group>"; };
-		C81518D2D10E4CF6E1940291980D4D19 /* es.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = es.plist; path = localizable/es.plist; sourceTree = "<group>"; };
-		CAA40A65B2C0D95BE157215B1907791F /* WAApImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAApImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
-		CCB8C02AE8E05F8FDEE1485A8A917119 /* WASdkImpl_CN-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "WASdkImpl_CN-xcframeworks.sh"; sourceTree = "<group>"; };
-		CCF7841468DC18EFB2E024AD027129D0 /* base.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = base.plist; path = localizable/base.plist; sourceTree = "<group>"; };
-		D0D8AB88F93CB8F8779001009025392E /* WACommon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WACommon.framework; path = frameworks/WACommon.framework; sourceTree = "<group>"; };
-		D1FFF41AAA75747259AC42E41E912B1D /* WAApwImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAApwImpl_CN.release.xcconfig; sourceTree = "<group>"; };
-		D484B450CEDE30D586962CF7D9782843 /* WAWebPayImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAWebPayImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
-		D9C14EC11926629577D7B655FC6AD381 /* wa_sdk_impl_config_winga.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_winga.xml; path = config/wa_sdk_impl_config_winga.xml; sourceTree = "<group>"; };
-		DEDAE7CEEC5B9C128C6A93AC831F2AE3 /* wa_sdk_track_config.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = wa_sdk_track_config.plist; path = config/wa_sdk_track_config.plist; sourceTree = "<group>"; };
-		E11205F820527AEAC7AB2CBE65E898A2 /* WASdkIntf_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WASdkIntf_CN.debug.xcconfig; sourceTree = "<group>"; };
-		E3A16B1692801856C672761CEC923251 /* WAQQImpl.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WAQQImpl.framework; path = frameworks/WAQQImpl.framework; sourceTree = "<group>"; };
-		E73E7B47969602CE35412697F335FABB /* WAAiHelpImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAAiHelpImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
-		ECFACB3C3592EE975912F4C2B160015F /* WAQQImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAQQImpl_CN.release.xcconfig; sourceTree = "<group>"; };
-		ED4A7C2897CF0FCB7CDD2B27279736C9 /* WAWechatImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAWechatImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
-		F4503E4A8942ED56B07065E0C67C26E4 /* WASdkIntf_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WASdkIntf_CN.release.xcconfig; sourceTree = "<group>"; };
-		F8DF6C1A0224057B51C20455A1819B51 /* wa_sdk_impl_config_webpay.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_webpay.xml; path = config/wa_sdk_impl_config_webpay.xml; sourceTree = "<group>"; };
-		FCDD1132E992719F1D8D9C546AC34E6C /* AIHelpSupportSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AIHelpSupportSDK.framework; path = frameworks/AIHelpSupportSDK.framework; sourceTree = "<group>"; };
+		BD697DA311ACB2929A3E7C874EC2C8C2 /* WAQQImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAQQImpl_CN.release.xcconfig; sourceTree = "<group>"; };
+		BDD3B4C3515C66414A0D7FE48417EDD1 /* Didomi.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = Didomi.xcframework; path = frameworks/Didomi.xcframework; sourceTree = "<group>"; };
+		BE71A739671081A56BFCD1FB1249E344 /* WAWechatImpl_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WAWechatImpl_CN.debug.xcconfig; sourceTree = "<group>"; };
+		C10B8DC9EED0C35C23FA7552DEDA5B40 /* WAGhgpImpl.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = WAGhgpImpl.xcframework; path = frameworks/WAGhgpImpl.xcframework; sourceTree = "<group>"; };
+		C26BACF8BA91B1310A1EC5D7ED7A8BFB /* WASdkImpl.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = WASdkImpl.xcframework; path = frameworks/WASdkImpl.xcframework; sourceTree = "<group>"; };
+		C2F0E31D7EAB4B6286F09E6AA67D2A24 /* th.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = th.plist; path = localizable/th.plist; sourceTree = "<group>"; };
+		CCCFE04F445B48CDCE82A94E063CADE1 /* AIHelpSupportSDK.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = AIHelpSupportSDK.bundle; path = res/AIHelpSupportSDK.bundle; sourceTree = "<group>"; };
+		CD08AAB56CFBA2227644956C9BE5D295 /* WASdkIntf_CN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WASdkIntf_CN.debug.xcconfig; sourceTree = "<group>"; };
+		D298D23189CBD5218BDC4257E1C68AD8 /* WASdkImpl_CN-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "WASdkImpl_CN-xcframeworks.sh"; sourceTree = "<group>"; };
+		D58F31A80C8B9FA3C45ABC23422D4DB3 /* TencentOpenApi_IOS_Bundle.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = TencentOpenApi_IOS_Bundle.bundle; path = bundle/TencentOpenApi_IOS_Bundle.bundle; sourceTree = "<group>"; };
+		D5AB731A06C59D5C2A21D209344C2B83 /* WACommon.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = WACommon.xcframework; path = frameworks/WACommon.xcframework; sourceTree = "<group>"; };
+		D760B81AB8A135783FE3414A41152429 /* WASdkImpl_CN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WASdkImpl_CN.release.xcconfig; sourceTree = "<group>"; };
+		DA78CDCF10099141D1C32018F850FF1A /* WAApV2Impl.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = WAApV2Impl.xcframework; path = frameworks/WAApV2Impl.xcframework; sourceTree = "<group>"; };
+		DC2B8D982458D02CF765497EB1450244 /* wa_sdk_track_config.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = wa_sdk_track_config.plist; path = config/wa_sdk_track_config.plist; sourceTree = "<group>"; };
+		DEF137DFE66F34BD9E7D8B9A9D60758F /* de.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = de.plist; path = localizable/de.plist; sourceTree = "<group>"; };
+		DF9B6002AAEACE7CDA23052346916B63 /* wa_sdk_impl_config_winga.xml */ = {isa = PBXFileReference; includeInIndex = 1; name = wa_sdk_impl_config_winga.xml; path = config/wa_sdk_impl_config_winga.xml; sourceTree = "<group>"; };
+		E3A3823DC1DF935AA4A3FEF2879B1AE1 /* base.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = base.plist; path = localizable/base.plist; sourceTree = "<group>"; };
+		E5299F34B726FBA196A16E061AA9E3A6 /* ru.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = ru.plist; path = localizable/ru.plist; sourceTree = "<group>"; };
+		FD469893F5AB11D3427820C974ED7FA5 /* WAApV2Impl_CN-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "WAApV2Impl_CN-xcframeworks.sh"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		851EB1999BD8DC3A28B328FFDC918864 /* Frameworks */ = {
+		BC101FC8D1C1086D4CA0B9428EF01304 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -309,52 +287,6 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		00C350A0E6447FED220EB327DE2A9ACD /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				B089B03708F072EEF01FB427C6426FFE /* WAApImpl.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		02EA6C0D14E86CB9E8E9A979708B5D88 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				8465FCA5D63C8EF2695E1BF331021FED /* WAWebPayImpl.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		06990612AA50B945F49B49B04E3A5129 /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				D484B450CEDE30D586962CF7D9782843 /* WAWebPayImpl_CN.debug.xcconfig */,
-				4F3A184358AFD17750B8D793FA3A6685 /* WAWebPayImpl_CN.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/WAWebPayImpl_CN";
-			sourceTree = "<group>";
-		};
-		0DCD51ADF7DB8FC70DC3E96E14B109A4 /* WASdkImpl_CN */ = {
-			isa = PBXGroup;
-			children = (
-				C217DB0D8272D43B640FDE0361318F41 /* Frameworks */,
-				2246DD0C87F053CE8CB6FBF50ED997CD /* Resources */,
-				ED5EAE73065A9B7F38E33203F6AB2D02 /* Support Files */,
-			);
-			name = WASdkImpl_CN;
-			path = WASdkImpl_CN;
-			sourceTree = "<group>";
-		};
-		10FB5C1BE9A9AB234FB16A7B3DD419E5 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				FCDD1132E992719F1D8D9C546AC34E6C /* AIHelpSupportSDK.framework */,
-				2598BA0544BA095F9276C8228BD29E2E /* WAAIhelpImpl.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 		132C2DD8A29FF54D79479A7BDEFB37B8 /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -363,97 +295,113 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		2246DD0C87F053CE8CB6FBF50ED997CD /* Resources */ = {
+		17E8D84D1E90D63B08A293283DBC09F6 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				CCF7841468DC18EFB2E024AD027129D0 /* base.plist */,
-				B5AFF1B4EBA54A30F1BE774CEA9AFD0C /* en.plist */,
-				C81518D2D10E4CF6E1940291980D4D19 /* es.plist */,
-				02D9CD9097BE69CBF0548EC6DA4A786F /* pt-BR.plist */,
-				8C5C877355FD452FF7ECFB1496E9ADE2 /* ru.plist */,
-				D9C14EC11926629577D7B655FC6AD381 /* wa_sdk_impl_config_winga.xml */,
-				2E6C4F758BA73FF8D932F0BF3FFD1CFE /* WASDK-Resource.bundle */,
-				75A58A8A6BC8FA1F097C12CB4E50338F /* zh-Hans.plist */,
-			);
-			name = Resources;
-			sourceTree = "<group>";
-		};
-		2F6DDB4D7AAECEA6975A0A55C885E1A5 /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				F8DF6C1A0224057B51C20455A1819B51 /* wa_sdk_impl_config_webpay.xml */,
-			);
-			name = Resources;
-			sourceTree = "<group>";
-		};
-		3522694BCC73DA8700DC1F68940BD5D6 /* WAApImpl_CN */ = {
-			isa = PBXGroup;
-			children = (
-				00C350A0E6447FED220EB327DE2A9ACD /* Frameworks */,
-				BB42D2D6ED03F4CAD0FFC0CCF4DEA1B1 /* Resources */,
-				FCA5A93265CE5CA57DF42C0E5846AE21 /* Support Files */,
-			);
-			name = WAApImpl_CN;
-			path = WAApImpl_CN;
-			sourceTree = "<group>";
-		};
-		3689697CC4B7EE267965BCF00FAB1AB6 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				C58865DF8C83C76405292BBB2E3AFBDA /* TencentOpenAPI.xcframework */,
-				E3A16B1692801856C672761CEC923251 /* WAQQImpl.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		3A39D2AE4D7315216D7F85F92E5EC47D /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				ED4A7C2897CF0FCB7CDD2B27279736C9 /* WAWechatImpl_CN.debug.xcconfig */,
-				6AF8A591FB687B0724142AB0D296BDA5 /* WAWechatImpl_CN.release.xcconfig */,
+				3AAA34E9C183F693F35F6A6B55BDBA58 /* WAWechatImpl_CN-xcframeworks.sh */,
+				BE71A739671081A56BFCD1FB1249E344 /* WAWechatImpl_CN.debug.xcconfig */,
+				64ECB6486B8EA7FF38CDDBC734980DCA /* WAWechatImpl_CN.release.xcconfig */,
 			);
 			name = "Support Files";
 			path = "../Target Support Files/WAWechatImpl_CN";
 			sourceTree = "<group>";
 		};
-		3E4F9BDC82BB1EFF1B5A959B26B625BA /* Support Files */ = {
+		20E237E194A03E325C0AA1EE33C66F56 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				E73E7B47969602CE35412697F335FABB /* WAAiHelpImpl_CN.debug.xcconfig */,
-				AB500BC7A351EFF9227731B49949AD67 /* WAAiHelpImpl_CN.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/WAAiHelpImpl_CN";
-			sourceTree = "<group>";
-		};
-		41CE79DB417B1C9BA1C86B5F9C6D2C01 /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				2730FE237750D45A5416D53EC56068B5 /* WAApwImpl_CN.debug.xcconfig */,
-				D1FFF41AAA75747259AC42E41E912B1D /* WAApwImpl_CN.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/WAApwImpl_CN";
-			sourceTree = "<group>";
-		};
-		5F977DC5380F613005332AFBFFE35F73 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				64BC2BB7906AEA4B301C2838EA44452D /* MJRefresh.framework */,
-				551EBA8698E9D21F1A4BA818990FDB49 /* WAApwImpl.framework */,
+				7E4FCDFF4BFD97251D12D8B9E7274C06 /* TencentOpenAPI.xcframework */,
+				67EB254469F30C08D552689BC3CD6745 /* WAQQImpl.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		6F8B2B0D1369053913E131F1CB56783F /* WAApwImpl_CN */ = {
+		2FF63E5118FC4C3158358993C1F5886E /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				5F977DC5380F613005332AFBFFE35F73 /* Frameworks */,
-				D7ED3708783149493ED4B509482B209D /* Resources */,
-				41CE79DB417B1C9BA1C86B5F9C6D2C01 /* Support Files */,
+				DA78CDCF10099141D1C32018F850FF1A /* WAApV2Impl.xcframework */,
 			);
-			name = WAApwImpl_CN;
-			path = WAApwImpl_CN;
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		3FDA138790B9F1663ED5D375B66720EE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2A7D2398AA2B6FAF09460A5917C975E1 /* WAWechatImpl.xcframework */,
+				5F875E6A333F144C752FE96382A7FC7A /* WechatOpenSDK.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		51848AA4C37D3D67BC957303949494E4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2F2BAE30323AA608910EE047F586E66C /* wa_sdk_impl_config_apple.xml */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		535F3E01D336F7099D9AD03FDC977FAD /* WAAiHelpImpl_CN */ = {
+			isa = PBXGroup;
+			children = (
+				EE5131E2848F1FC9E23E7DE48989462C /* Frameworks */,
+				F4FC24268621759D98DDA4689CFEEE16 /* Resources */,
+				A036A73A9EAA7DEDC5A0CB287658CC32 /* Support Files */,
+			);
+			name = WAAiHelpImpl_CN;
+			path = WAAiHelpImpl_CN;
+			sourceTree = "<group>";
+		};
+		53616224AA46942087D72CE45CF16744 /* WAQQImpl_CN */ = {
+			isa = PBXGroup;
+			children = (
+				20E237E194A03E325C0AA1EE33C66F56 /* Frameworks */,
+				556EEE3DE33F6F46C9274397A1C188C6 /* Resources */,
+				587DF44ED4B2FC4CEE391EB959D8DCFE /* Support Files */,
+			);
+			name = WAQQImpl_CN;
+			path = WAQQImpl_CN;
+			sourceTree = "<group>";
+		};
+		556EEE3DE33F6F46C9274397A1C188C6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D58F31A80C8B9FA3C45ABC23422D4DB3 /* TencentOpenApi_IOS_Bundle.bundle */,
+				866C5DC97AA1AB473AFE546650EDF18A /* wa_sdk_impl_config_qq.xml */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		587DF44ED4B2FC4CEE391EB959D8DCFE /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				44CC9480A9AE901035BFF0594F7411A5 /* WAQQImpl_CN-xcframeworks.sh */,
+				8EEAD7F0F5860F6984A224DA5D2558FB /* WAQQImpl_CN.debug.xcconfig */,
+				BD697DA311ACB2929A3E7C874EC2C8C2 /* WAQQImpl_CN.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/WAQQImpl_CN";
+			sourceTree = "<group>";
+		};
+		6A356865EF61050C135F8B7BC8EFB4F8 /* WASdkIntf_CN */ = {
+			isa = PBXGroup;
+			children = (
+				D866D3E338109BE4FBC4FCCD248ED715 /* Frameworks */,
+				85FAD5B38055C4848AA4A6241BDBB701 /* Resources */,
+				BD78C5433480AC2EA5CF855C601E85EE /* Support Files */,
+			);
+			name = WASdkIntf_CN;
+			path = WASdkIntf_CN;
+			sourceTree = "<group>";
+		};
+		6EBBDC046705D75925E3D738FE2D3A62 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				7588BD7B8537B949F3430C50CC696DAC /* WAGhgpImpl_CN-xcframeworks.sh */,
+				8CE0AF2B2A238310BDBBB11D3F1B0069 /* WAGhgpImpl_CN.debug.xcconfig */,
+				7E7425534300D1AB244C61E1D1567F6B /* WAGhgpImpl_CN.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/WAGhgpImpl_CN";
 			sourceTree = "<group>";
 		};
 		6FE0F6EE94E27B712574F4B3604BE881 /* Targets Support Files */ = {
@@ -464,138 +412,106 @@
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
-		75242D44AEB7732F344CF198009EB934 /* Frameworks */ = {
+		786E00A5CBD08276E5E1914E81AA343E /* WAGhgpImpl_CN */ = {
 			isa = PBXGroup;
 			children = (
-				85BBC81CC7BAE8FD9ADF35B69272C6C6 /* WAWechatImpl.framework */,
+				B96EE57DAA61A7DD963656134559CE52 /* Frameworks */,
+				9ED2EF1D6729DB74F3D79B854D4B55BE /* Resources */,
+				6EBBDC046705D75925E3D738FE2D3A62 /* Support Files */,
 			);
-			name = Frameworks;
+			name = WAGhgpImpl_CN;
+			path = WAGhgpImpl_CN;
 			sourceTree = "<group>";
 		};
-		77D4A6DD10263F7D164F0EA11BB97BF6 /* WAAiHelpImpl_CN */ = {
+		85FAD5B38055C4848AA4A6241BDBB701 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				10FB5C1BE9A9AB234FB16A7B3DD419E5 /* Frameworks */,
-				8BB4473C8C23C32D5CD2129B20C792E4 /* Resources */,
-				3E4F9BDC82BB1EFF1B5A959B26B625BA /* Support Files */,
-			);
-			name = WAAiHelpImpl_CN;
-			path = WAAiHelpImpl_CN;
-			sourceTree = "<group>";
-		};
-		88CCA6E00EDEC5B487A48484F2AE5DFD /* WAQQImpl_CN */ = {
-			isa = PBXGroup;
-			children = (
-				3689697CC4B7EE267965BCF00FAB1AB6 /* Frameworks */,
-				9B3EE10C244309C6800DA322BDFE8C5D /* Resources */,
-				9DA1B4D54D9DFDEADFDC1B462670EFE0 /* Support Files */,
-			);
-			name = WAQQImpl_CN;
-			path = WAQQImpl_CN;
-			sourceTree = "<group>";
-		};
-		88F9364C32FA1398A861E5FAEB121D45 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				77D4A6DD10263F7D164F0EA11BB97BF6 /* WAAiHelpImpl_CN */,
-				3522694BCC73DA8700DC1F68940BD5D6 /* WAApImpl_CN */,
-				6F8B2B0D1369053913E131F1CB56783F /* WAApwImpl_CN */,
-				88CCA6E00EDEC5B487A48484F2AE5DFD /* WAQQImpl_CN */,
-				0DCD51ADF7DB8FC70DC3E96E14B109A4 /* WASdkImpl_CN */,
-				928D84369BEC064D88E17E247555C18B /* WASdkIntf_CN */,
-				ABC445F831F23F5CEA332357CD78BDFD /* WAWebPayImpl_CN */,
-				D223C95AAE80FFBB340F995E5FF9B012 /* WAWechatImpl_CN */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
-		8BB4473C8C23C32D5CD2129B20C792E4 /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				1EB5385309F62C7DEF8EBCEF6F705F86 /* AIHelpSupportSDK.bundle */,
-				01F1C30C3521C903C8EC061CD909D72E /* wa_sdk_impl_config_aihelp.xml */,
+				0B13812E411F43568281D466098A545F /* wa_sdk.plist */,
+				DC2B8D982458D02CF765497EB1450244 /* wa_sdk_track_config.plist */,
 			);
 			name = Resources;
 			sourceTree = "<group>";
 		};
-		928D84369BEC064D88E17E247555C18B /* WASdkIntf_CN */ = {
+		99AAA10A2B39AF65680E3163D3C22182 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				9E760FE0757967FE1B83016F9C3272C7 /* Frameworks */,
-				AC8177F31EE5A284627DBA5F55CED0DC /* Resources */,
-				F90AD35A91EFC025ABCDA938D1B38852 /* Support Files */,
-			);
-			name = WASdkIntf_CN;
-			path = WASdkIntf_CN;
-			sourceTree = "<group>";
-		};
-		9B3EE10C244309C6800DA322BDFE8C5D /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				4299644805BEB0A9BBED51D326310081 /* TencentOpenApi_IOS_Bundle.bundle */,
-				73A957FF29C330A2864ED4E196A6D461 /* wa_sdk_impl_config_qq.xml */,
-			);
-			name = Resources;
-			sourceTree = "<group>";
-		};
-		9DA1B4D54D9DFDEADFDC1B462670EFE0 /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				A0DEA2782D39FD39A6F573FCA43F1C30 /* WAQQImpl_CN-xcframeworks.sh */,
-				3914AC0DB5CCD915622BDF00E5D90064 /* WAQQImpl_CN.debug.xcconfig */,
-				ECFACB3C3592EE975912F4C2B160015F /* WAQQImpl_CN.release.xcconfig */,
+				D298D23189CBD5218BDC4257E1C68AD8 /* WASdkImpl_CN-xcframeworks.sh */,
+				6D812DBC55FE404CCA2D554D5F394A2E /* WASdkImpl_CN.debug.xcconfig */,
+				D760B81AB8A135783FE3414A41152429 /* WASdkImpl_CN.release.xcconfig */,
 			);
 			name = "Support Files";
-			path = "../Target Support Files/WAQQImpl_CN";
+			path = "../Target Support Files/WASdkImpl_CN";
 			sourceTree = "<group>";
 		};
-		9E760FE0757967FE1B83016F9C3272C7 /* Frameworks */ = {
+		9ED2EF1D6729DB74F3D79B854D4B55BE /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				438F0F1700005374B8ACB53899170DE2 /* WASdkIntf.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		ABC445F831F23F5CEA332357CD78BDFD /* WAWebPayImpl_CN */ = {
-			isa = PBXGroup;
-			children = (
-				02EA6C0D14E86CB9E8E9A979708B5D88 /* Frameworks */,
-				2F6DDB4D7AAECEA6975A0A55C885E1A5 /* Resources */,
-				06990612AA50B945F49B49B04E3A5129 /* Support Files */,
-			);
-			name = WAWebPayImpl_CN;
-			path = WAWebPayImpl_CN;
-			sourceTree = "<group>";
-		};
-		AC8177F31EE5A284627DBA5F55CED0DC /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				0E3D9E24A630D28FE60CD0BBAC164444 /* wa_sdk.plist */,
-				DEDAE7CEEC5B9C128C6A93AC831F2AE3 /* wa_sdk_track_config.plist */,
+				1A851319F37CABA43741C0A94CE97133 /* wa_sdk_impl_config_ghgp.xml */,
 			);
 			name = Resources;
 			sourceTree = "<group>";
 		};
-		BB42D2D6ED03F4CAD0FFC0CCF4DEA1B1 /* Resources */ = {
+		A036A73A9EAA7DEDC5A0CB287658CC32 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				72A52C675B6CD5B1DB49AB2978A573C5 /* wa_sdk_impl_config_apple.xml */,
+				33701114FC6B557F412DAD74E72E2BC6 /* WAAiHelpImpl_CN-xcframeworks.sh */,
+				37152BAF23CF40FD640037AA4E7A8C76 /* WAAiHelpImpl_CN.debug.xcconfig */,
+				524E5BB6068406A14828209C0B119E0C /* WAAiHelpImpl_CN.release.xcconfig */,
 			);
-			name = Resources;
+			name = "Support Files";
+			path = "../Target Support Files/WAAiHelpImpl_CN";
 			sourceTree = "<group>";
 		};
-		C217DB0D8272D43B640FDE0361318F41 /* Frameworks */ = {
+		B2771BA549B517443DAE4776D48E61F9 /* WASdkImpl_CN */ = {
 			isa = PBXGroup;
 			children = (
-				9A2EA316FCB812AC8651BA62CA65BED0 /* AFNetworking.framework */,
-				6361A9E110619352DAEB7F9C66F341EA /* Didomi.xcframework */,
-				719EE3D03CF55EA4B5E2B32D4BFF35B5 /* FMDB.framework */,
-				36EF3D87A69CA46ABC8411BD633F526F /* Toast.framework */,
-				D0D8AB88F93CB8F8779001009025392E /* WACommon.framework */,
-				93F1C9BAC87A35F938F557DB4110C07F /* WASdkImpl.framework */,
+				E6310900962CAD618D5376DC32EF72B5 /* Frameworks */,
+				FE497A9826BDFEC517EF395691FD34D9 /* Resources */,
+				99AAA10A2B39AF65680E3163D3C22182 /* Support Files */,
+			);
+			name = WASdkImpl_CN;
+			path = WASdkImpl_CN;
+			sourceTree = "<group>";
+		};
+		B96EE57DAA61A7DD963656134559CE52 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C10B8DC9EED0C35C23FA7552DEDA5B40 /* WAGhgpImpl.xcframework */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BD78C5433480AC2EA5CF855C601E85EE /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				43D37CCBAD027D6F70EDFAB3BF09F2D9 /* WASdkIntf_CN-xcframeworks.sh */,
+				CD08AAB56CFBA2227644956C9BE5D295 /* WASdkIntf_CN.debug.xcconfig */,
+				63CF03DDCA2FB276F00659B942A3038D /* WASdkIntf_CN.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/WASdkIntf_CN";
+			sourceTree = "<group>";
+		};
+		C2311938744341C3D22E86C4539B4B4C /* WAApV2Impl_CN */ = {
+			isa = PBXGroup;
+			children = (
+				2FF63E5118FC4C3158358993C1F5886E /* Frameworks */,
+				51848AA4C37D3D67BC957303949494E4 /* Resources */,
+				CE5DE6E58D52F029279B0FA21CACE1EE /* Support Files */,
+			);
+			name = WAApV2Impl_CN;
+			path = WAApV2Impl_CN;
+			sourceTree = "<group>";
+		};
+		CE5DE6E58D52F029279B0FA21CACE1EE /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				FD469893F5AB11D3427820C974ED7FA5 /* WAApV2Impl_CN-xcframeworks.sh */,
+				ADC103AD9EA645FFEBD19FB477934354 /* WAApV2Impl_CN.debug.xcconfig */,
+				9E4B719037D03DE70554AF79C5669FC9 /* WAApV2Impl_CN.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/WAApV2Impl_CN";
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
@@ -603,34 +519,61 @@
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
 				D89477F20FB1DE18A04690586D7808C4 /* Frameworks */,
-				88F9364C32FA1398A861E5FAEB121D45 /* Pods */,
+				E0DC0873F95309A9DE9E468FD4893C5C /* Pods */,
 				132C2DD8A29FF54D79479A7BDEFB37B8 /* Products */,
 				6FE0F6EE94E27B712574F4B3604BE881 /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
 		};
-		D223C95AAE80FFBB340F995E5FF9B012 /* WAWechatImpl_CN */ = {
+		D866D3E338109BE4FBC4FCCD248ED715 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				75242D44AEB7732F344CF198009EB934 /* Frameworks */,
-				FB78A9B4C4E699F07C2D3F098E2FE660 /* Resources */,
-				3A39D2AE4D7315216D7F85F92E5EC47D /* Support Files */,
+				4BAD377B789DF30716C41136C5A5BF2D /* WASdkIntf.xcframework */,
 			);
-			name = WAWechatImpl_CN;
-			path = WAWechatImpl_CN;
-			sourceTree = "<group>";
-		};
-		D7ED3708783149493ED4B509482B209D /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				4C7DABD7CBB6828C171FF36326A6C98B /* wa_sdk_impl_config_apw.xml */,
-			);
-			name = Resources;
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		D89477F20FB1DE18A04690586D7808C4 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E0AF0922165C48EE8E6696F3EF5857A6 /* WAWechatImpl_CN */ = {
+			isa = PBXGroup;
+			children = (
+				3FDA138790B9F1663ED5D375B66720EE /* Frameworks */,
+				F46D8D2B67DDF8037348F7E76B4D6DD0 /* Resources */,
+				17E8D84D1E90D63B08A293283DBC09F6 /* Support Files */,
+			);
+			name = WAWechatImpl_CN;
+			path = WAWechatImpl_CN;
+			sourceTree = "<group>";
+		};
+		E0DC0873F95309A9DE9E468FD4893C5C /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				535F3E01D336F7099D9AD03FDC977FAD /* WAAiHelpImpl_CN */,
+				C2311938744341C3D22E86C4539B4B4C /* WAApV2Impl_CN */,
+				786E00A5CBD08276E5E1914E81AA343E /* WAGhgpImpl_CN */,
+				53616224AA46942087D72CE45CF16744 /* WAQQImpl_CN */,
+				B2771BA549B517443DAE4776D48E61F9 /* WASdkImpl_CN */,
+				6A356865EF61050C135F8B7BC8EFB4F8 /* WASdkIntf_CN */,
+				E0AF0922165C48EE8E6696F3EF5857A6 /* WAWechatImpl_CN */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		E6310900962CAD618D5376DC32EF72B5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1AFB1B1C7122AD89F231073895262E9C /* AFNetworking.xcframework */,
+				BDD3B4C3515C66414A0D7FE48417EDD1 /* Didomi.xcframework */,
+				57D7B7DB51FA14E29838DDE8948F9E7A /* FMDB.xcframework */,
+				B180851A8D059AE0F90A70A6BBEC7175 /* Toast.xcframework */,
+				D5AB731A06C59D5C2A21D209344C2B83 /* WACommon.xcframework */,
+				C26BACF8BA91B1310A1EC5D7ED7A8BFB /* WASdkImpl.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -650,49 +593,55 @@
 			path = "Target Support Files/Pods-WADemocn";
 			sourceTree = "<group>";
 		};
-		ED5EAE73065A9B7F38E33203F6AB2D02 /* Support Files */ = {
+		EE5131E2848F1FC9E23E7DE48989462C /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				CCB8C02AE8E05F8FDEE1485A8A917119 /* WASdkImpl_CN-xcframeworks.sh */,
-				3CE3FC3603127801720443FEA1BCB60E /* WASdkImpl_CN.debug.xcconfig */,
-				2E25AE1BF6EA6060E9703EB128D0D1F5 /* WASdkImpl_CN.release.xcconfig */,
+				3E0733929B25C496B18A210302350354 /* AIHelpSupportSDK.xcframework */,
+				72545688BBBE4518D93E2CED55AEDAD0 /* WAAIhelpImpl.xcframework */,
 			);
-			name = "Support Files";
-			path = "../Target Support Files/WASdkImpl_CN";
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		F90AD35A91EFC025ABCDA938D1B38852 /* Support Files */ = {
+		F46D8D2B67DDF8037348F7E76B4D6DD0 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				E11205F820527AEAC7AB2CBE65E898A2 /* WASdkIntf_CN.debug.xcconfig */,
-				F4503E4A8942ED56B07065E0C67C26E4 /* WASdkIntf_CN.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/WASdkIntf_CN";
-			sourceTree = "<group>";
-		};
-		FB78A9B4C4E699F07C2D3F098E2FE660 /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				37C8FDE7825D54A6CE34F39CA8065DA9 /* wa_sdk_impl_config_wechat.xml */,
+				A27ED445C8B46ABAFC361A2AD4773AC0 /* wa_sdk_impl_config_wechat.xml */,
 			);
 			name = Resources;
 			sourceTree = "<group>";
 		};
-		FCA5A93265CE5CA57DF42C0E5846AE21 /* Support Files */ = {
+		F4FC24268621759D98DDA4689CFEEE16 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				CAA40A65B2C0D95BE157215B1907791F /* WAApImpl_CN.debug.xcconfig */,
-				0D00044C9F18D5CA6B30FB625DBE78EC /* WAApImpl_CN.release.xcconfig */,
+				CCCFE04F445B48CDCE82A94E063CADE1 /* AIHelpSupportSDK.bundle */,
+				0806226BE4EA95899304EFF818430953 /* wa_sdk_impl_config_aihelp.xml */,
 			);
-			name = "Support Files";
-			path = "../Target Support Files/WAApImpl_CN";
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		FE497A9826BDFEC517EF395691FD34D9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E3A3823DC1DF935AA4A3FEF2879B1AE1 /* base.plist */,
+				DEF137DFE66F34BD9E7D8B9A9D60758F /* de.plist */,
+				17E31D0ADFAA4D1F2E6D136C202E9F08 /* en.plist */,
+				9DBA87521D48D30D6F9A7754AAE5B011 /* es.plist */,
+				782B8391BB44664D4FD61C3CA42DC89B /* id.plist */,
+				891909BC92F6493B514C6230E62D1E70 /* pt.plist */,
+				E5299F34B726FBA196A16E061AA9E3A6 /* ru.plist */,
+				C2F0E31D7EAB4B6286F09E6AA67D2A24 /* th.plist */,
+				DF9B6002AAEACE7CDA23052346916B63 /* wa_sdk_impl_config_winga.xml */,
+				0C0A7CF4EC2F510CDBD661B7D9821D44 /* WASDK-Resource.bundle */,
+				A92915E5F7DF419BF6A57886FCA182D6 /* zh-Hans.plist */,
+				B2D4269BB40EACEE3D987E12A2C2EC8B /* zh-Hant.plist */,
+			);
+			name = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		C3E0F9F464C87AEFA409FFFDD5908FB9 /* Headers */ = {
+		59F74BF21E3337973823620E85F88D38 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -704,23 +653,22 @@
 /* Begin PBXNativeTarget section */
 		F74C8E5F13CACC0FC1D6E3E767716A5C /* Pods-WADemocn */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 86E3F9118028792C22ADB50E39ADBB58 /* Build configuration list for PBXNativeTarget "Pods-WADemocn" */;
+			buildConfigurationList = 2084EDFCE75244D3149B29F546D24918 /* Build configuration list for PBXNativeTarget "Pods-WADemocn" */;
 			buildPhases = (
-				C3E0F9F464C87AEFA409FFFDD5908FB9 /* Headers */,
-				69099DFBE24E9C471A06530180D996E3 /* Sources */,
-				851EB1999BD8DC3A28B328FFDC918864 /* Frameworks */,
+				59F74BF21E3337973823620E85F88D38 /* Headers */,
+				084B2720FD05757C3AE6D89857B71042 /* Sources */,
+				BC101FC8D1C1086D4CA0B9428EF01304 /* Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				6A6E292E315021E86998AC42281C67BA /* PBXTargetDependency */,
-				4F4BC97EDCD323E84DA1A09277348CB4 /* PBXTargetDependency */,
-				2DC8611343557F0CCFE8FA8BD8ECCFEC /* PBXTargetDependency */,
-				379E523A54D370ECAFC2AA3A22400146 /* PBXTargetDependency */,
-				6C3047C6B0A3864563CF7789983D9C49 /* PBXTargetDependency */,
-				E5164BA7B7EC990B7CC3AE01F5631DBA /* PBXTargetDependency */,
-				5F74CF42F6237E8277E90240E933DDA3 /* PBXTargetDependency */,
-				4FFA4A68DA21B7430ACEC1EAA5F88CB1 /* PBXTargetDependency */,
+				9473FC0A01C641BCB3267B2021CA7D46 /* PBXTargetDependency */,
+				6E682B5D8DD85AB23290623EA1BA2F77 /* PBXTargetDependency */,
+				B202D891F7D5626F86E80034194CC9F1 /* PBXTargetDependency */,
+				3C32462D9A30F3CFD57C78B5D710B4E8 /* PBXTargetDependency */,
+				3308D3912EF76B79AE359ABF966E3C89 /* PBXTargetDependency */,
+				EACA74D18AE91D0CFC463A23F05DF2A8 /* PBXTargetDependency */,
+				8C96F33B821196DAFEAE3E322AC836A6 /* PBXTargetDependency */,
 			);
 			name = "Pods-WADemocn";
 			productName = "Pods-WADemocn";
@@ -733,8 +681,8 @@
 		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1500;
-				LastUpgradeCheck = 1500;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
 			};
 			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
 			compatibilityVersion = "Xcode 3.2";
@@ -745,25 +693,130 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
 			productRefGroup = 132C2DD8A29FF54D79479A7BDEFB37B8 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				F74C8E5F13CACC0FC1D6E3E767716A5C /* Pods-WADemocn */,
 				726C579FAD35745BF2197D05DEACB2AB /* WAAiHelpImpl_CN */,
-				EFC8232C0D53668D015C8A22E0A2F3A5 /* WAApImpl_CN */,
-				620F337E709BADFF89171F70E91C3E63 /* WAApwImpl_CN */,
+				98A68C7E595A30A4EB610DC992C2F0D6 /* WAApV2Impl_CN */,
+				4471B03C73D56CB8ACAB2DC346CB3AFA /* WAGhgpImpl_CN */,
 				66C470B1A3558E99C66F7E3BA69030F1 /* WAQQImpl_CN */,
 				B214E7BF290498102642CCE31204E0E5 /* WASdkImpl_CN */,
 				5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */,
-				69C16EE09CDE7732C3EA907532F02055 /* WAWebPayImpl_CN */,
 				6943F619B4728F2E2269F37A7D4A31B8 /* WAWechatImpl_CN */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		B15A97D749BFF0AF392386E19268DA0B /* [CP] Copy XCFrameworks */ = {
+		108291BDEF70D12BF4945A52301ACC24 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/WAAiHelpImpl_CN/WAAiHelpImpl_CN-xcframeworks.sh",
+				"${PODS_ROOT}/WAAiHelpImpl_CN/frameworks/AIHelpSupportSDK.xcframework",
+				"${PODS_ROOT}/WAAiHelpImpl_CN/frameworks/WAAIhelpImpl.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WAAiHelpImpl_CN/AIHelpSupportSDK.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WAAiHelpImpl_CN/WAAIhelpImpl.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/WAAiHelpImpl_CN/WAAiHelpImpl_CN-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		33EF3A81C6A0B851783F9FF480629627 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/WAWechatImpl_CN/WAWechatImpl_CN-xcframeworks.sh",
+				"${PODS_ROOT}/WAWechatImpl_CN/frameworks/WAWechatImpl.xcframework",
+				"${PODS_ROOT}/WAWechatImpl_CN/frameworks/WechatOpenSDK.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WAWechatImpl_CN/WAWechatImpl.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WAWechatImpl_CN/WechatOpenSDK.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/WAWechatImpl_CN/WAWechatImpl_CN-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		62D6BE16CA20302EC56B06EFC8DA1CF8 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/WASdkIntf_CN/WASdkIntf_CN-xcframeworks.sh",
+				"${PODS_ROOT}/WASdkIntf_CN/frameworks/WASdkIntf.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WASdkIntf_CN/WASdkIntf.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/WASdkIntf_CN/WASdkIntf_CN-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D1D03FCA384550FBDABAE4FB75FE12AA /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/WASdkImpl_CN/WASdkImpl_CN-xcframeworks.sh",
+				"${PODS_ROOT}/WASdkImpl_CN/frameworks/AFNetworking.xcframework",
+				"${PODS_ROOT}/WASdkImpl_CN/frameworks/Didomi.xcframework",
+				"${PODS_ROOT}/WASdkImpl_CN/frameworks/FMDB.xcframework",
+				"${PODS_ROOT}/WASdkImpl_CN/frameworks/Toast.xcframework",
+				"${PODS_ROOT}/WASdkImpl_CN/frameworks/WACommon.xcframework",
+				"${PODS_ROOT}/WASdkImpl_CN/frameworks/WASdkImpl.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WASdkImpl_CN/AFNetworking.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WASdkImpl_CN/Didomi.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WASdkImpl_CN/FMDB.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WASdkImpl_CN/Toast.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WASdkImpl_CN/WACommon.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WASdkImpl_CN/WASdkImpl.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/WASdkImpl_CN/WASdkImpl_CN-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D318B79C348E2CE88A1D4AD482B9475D /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/WAApV2Impl_CN/WAApV2Impl_CN-xcframeworks.sh",
+				"${PODS_ROOT}/WAApV2Impl_CN/frameworks/WAApV2Impl.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WAApV2Impl_CN/WAApV2Impl.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/WAApV2Impl_CN/WAApV2Impl_CN-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D7FC9679AC95C7363FC041F0C3655797 /* [CP] Copy XCFrameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -771,198 +824,191 @@
 			inputPaths = (
 				"${PODS_ROOT}/Target Support Files/WAQQImpl_CN/WAQQImpl_CN-xcframeworks.sh",
 				"${PODS_ROOT}/WAQQImpl_CN/frameworks/TencentOpenAPI.xcframework",
+				"${PODS_ROOT}/WAQQImpl_CN/frameworks/WAQQImpl.xcframework",
 			);
 			name = "[CP] Copy XCFrameworks";
 			outputPaths = (
 				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WAQQImpl_CN/TencentOpenAPI.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WAQQImpl_CN/WAQQImpl.framework",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${PODS_ROOT}/Target Support Files/WAQQImpl_CN/WAQQImpl_CN-xcframeworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		D5C9345A905F0A457362570F401E3416 /* [CP] Copy XCFrameworks */ = {
+		D8F85820CC63FAB94223044DA0BBE49F /* [CP] Copy XCFrameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/WASdkImpl_CN/WASdkImpl_CN-xcframeworks.sh",
-				"${PODS_ROOT}/WASdkImpl_CN/frameworks/Didomi.xcframework",
+				"${PODS_ROOT}/Target Support Files/WAGhgpImpl_CN/WAGhgpImpl_CN-xcframeworks.sh",
+				"${PODS_ROOT}/WAGhgpImpl_CN/frameworks/WAGhgpImpl.xcframework",
 			);
 			name = "[CP] Copy XCFrameworks";
 			outputPaths = (
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WASdkImpl_CN/Didomi.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/WAGhgpImpl_CN/WAGhgpImpl.framework",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/WASdkImpl_CN/WASdkImpl_CN-xcframeworks.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/WAGhgpImpl_CN/WAGhgpImpl_CN-xcframeworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		69099DFBE24E9C471A06530180D996E3 /* Sources */ = {
+		084B2720FD05757C3AE6D89857B71042 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FA98A80BA351937FD2BE04AD20611C3D /* Pods-WADemocn-dummy.m in Sources */,
+				FE556F562EFEC9162886B22C8BC18F4C /* Pods-WADemocn-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		15CD359286B68C4AF9FEAB04B9460F43 /* PBXTargetDependency */ = {
+		3308D3912EF76B79AE359ABF966E3C89 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			name = WASdkIntf_CN;
-			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
-			targetProxy = 15ED8C770D7D4ECE7FAB114B65C5AA61 /* PBXContainerItemProxy */;
+			name = WASdkImpl_CN;
+			target = B214E7BF290498102642CCE31204E0E5 /* WASdkImpl_CN */;
+			targetProxy = 6F0E3F1E5D4AA30B88C427141984D88E /* PBXContainerItemProxy */;
 		};
-		2DC8611343557F0CCFE8FA8BD8ECCFEC /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = WAApwImpl_CN;
-			target = 620F337E709BADFF89171F70E91C3E63 /* WAApwImpl_CN */;
-			targetProxy = B9719C66C01212ADFC2664F4223B55AF /* PBXContainerItemProxy */;
-		};
-		379E523A54D370ECAFC2AA3A22400146 /* PBXTargetDependency */ = {
+		3C32462D9A30F3CFD57C78B5D710B4E8 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WAQQImpl_CN;
 			target = 66C470B1A3558E99C66F7E3BA69030F1 /* WAQQImpl_CN */;
-			targetProxy = 2ABAC6DF2D7581BCC1D5A7028FCAE6CA /* PBXContainerItemProxy */;
+			targetProxy = 1EFD95BD7C040A9ABA427F9030795C1D /* PBXContainerItemProxy */;
 		};
-		37A75CF8F11F6BD81992760B10D08A56 /* PBXTargetDependency */ = {
+		4DA809A993CECE9CAAEF21D5ADDE80C5 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WASdkIntf_CN;
 			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
-			targetProxy = BA2849368F89EC97E11C98B620AF361C /* PBXContainerItemProxy */;
+			targetProxy = BC60755FF2D1372E0504ADA86BFDC7DE /* PBXContainerItemProxy */;
 		};
-		3BF5AA66FE3C302701DE5DE7CAE15F7E /* PBXTargetDependency */ = {
+		55121FC224456FAB07AD04E253A6AEEA /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WASdkIntf_CN;
 			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
-			targetProxy = 5760FDDCF3FEF0D6BF44B45112ABC7E9 /* PBXContainerItemProxy */;
+			targetProxy = 165A7DC6CAE4CB38A1D11ABCF39D8760 /* PBXContainerItemProxy */;
 		};
-		4214303A454A3B2CB306E0AB9E019806 /* PBXTargetDependency */ = {
+		6172FABFFDBB7FA9F9592E5E6F427781 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = WASdkIntf_CN;
+			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
+			targetProxy = 8C809A4D263C9ED16A25CA9D51302329 /* PBXContainerItemProxy */;
+		};
+		64D6091C5BBE447E83403526576FFFFF /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WASdkImpl_CN;
 			target = B214E7BF290498102642CCE31204E0E5 /* WASdkImpl_CN */;
-			targetProxy = C51CA103A4001EBB70987B141CE48571 /* PBXContainerItemProxy */;
+			targetProxy = 8B1E41520088335AB903613ABF196F7E /* PBXContainerItemProxy */;
 		};
-		4F4BC97EDCD323E84DA1A09277348CB4 /* PBXTargetDependency */ = {
+		6E682B5D8DD85AB23290623EA1BA2F77 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			name = WAApImpl_CN;
-			target = EFC8232C0D53668D015C8A22E0A2F3A5 /* WAApImpl_CN */;
-			targetProxy = EC270E60C1362EE350B5B7BE9380ED7C /* PBXContainerItemProxy */;
+			name = WAApV2Impl_CN;
+			target = 98A68C7E595A30A4EB610DC992C2F0D6 /* WAApV2Impl_CN */;
+			targetProxy = DC2DB91EA027AD801642A151D5B05BED /* PBXContainerItemProxy */;
 		};
-		4FFA4A68DA21B7430ACEC1EAA5F88CB1 /* PBXTargetDependency */ = {
+		8C96F33B821196DAFEAE3E322AC836A6 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WAWechatImpl_CN;
 			target = 6943F619B4728F2E2269F37A7D4A31B8 /* WAWechatImpl_CN */;
-			targetProxy = 9FDCC75DB87F9D3280BD8E170B204C4C /* PBXContainerItemProxy */;
+			targetProxy = A0AD7B04C7026C1C79DB44FB767E333D /* PBXContainerItemProxy */;
 		};
-		5F74CF42F6237E8277E90240E933DDA3 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = WAWebPayImpl_CN;
-			target = 69C16EE09CDE7732C3EA907532F02055 /* WAWebPayImpl_CN */;
-			targetProxy = 1C22BCAC3250CCF4BB36C7388B5E16A8 /* PBXContainerItemProxy */;
-		};
-		6394BA82FE774C57272671960F980D07 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = WASdkImpl_CN;
-			target = B214E7BF290498102642CCE31204E0E5 /* WASdkImpl_CN */;
-			targetProxy = C87DDA1F5A6789321CC6BD16BBE83D06 /* PBXContainerItemProxy */;
-		};
-		6A6E292E315021E86998AC42281C67BA /* PBXTargetDependency */ = {
+		9473FC0A01C641BCB3267B2021CA7D46 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WAAiHelpImpl_CN;
 			target = 726C579FAD35745BF2197D05DEACB2AB /* WAAiHelpImpl_CN */;
-			targetProxy = 6C2E9375CDE0F9A22DEE6641A8621258 /* PBXContainerItemProxy */;
+			targetProxy = AB3E30A7AA61F025CC7CCC1CDF02038B /* PBXContainerItemProxy */;
 		};
-		6C3047C6B0A3864563CF7789983D9C49 /* PBXTargetDependency */ = {
+		94BEF3D9A4F6699F25C04AB3A08631AE /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WASdkImpl_CN;
 			target = B214E7BF290498102642CCE31204E0E5 /* WASdkImpl_CN */;
-			targetProxy = FF22B5ED74CF409330F3194670F0A891 /* PBXContainerItemProxy */;
+			targetProxy = 54610BC9392890B86FAD7684A3BEF049 /* PBXContainerItemProxy */;
 		};
-		A512A4A7883240058268ACA40591496D /* PBXTargetDependency */ = {
+		9A106B1429E51CE7B7980C6CB1F48100 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WASdkImpl_CN;
 			target = B214E7BF290498102642CCE31204E0E5 /* WASdkImpl_CN */;
-			targetProxy = 48CD95E24991FC86DBE40807F91856EB /* PBXContainerItemProxy */;
+			targetProxy = 1EC475417B6DBA8E47571B4DD6104500 /* PBXContainerItemProxy */;
 		};
-		B62C82E5008694D1FF786CB681DB8B2B /* PBXTargetDependency */ = {
+		B202D891F7D5626F86E80034194CC9F1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = WAGhgpImpl_CN;
+			target = 4471B03C73D56CB8ACAB2DC346CB3AFA /* WAGhgpImpl_CN */;
+			targetProxy = 8B62912C6611E31808A0F0AC0DB44CD7 /* PBXContainerItemProxy */;
+		};
+		D5A8BA99EBFDFF0AA207EB6A3013935A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = WASdkIntf_CN;
+			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
+			targetProxy = 43C7EFD70E3D9FD4C0D51179D5B66063 /* PBXContainerItemProxy */;
+		};
+		D6EF45FC63072BF0F4CC525A65723CB5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = WASdkIntf_CN;
+			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
+			targetProxy = 4145536A9C5F220EA8086EA97CD581AC /* PBXContainerItemProxy */;
+		};
+		EACA74D18AE91D0CFC463A23F05DF2A8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = WASdkIntf_CN;
+			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
+			targetProxy = 54AFCA9A6819CA95C0224E8BBAE85BFF /* PBXContainerItemProxy */;
+		};
+		EB98F95ABC84C4D34BDF8F521E3BC94E /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WASdkImpl_CN;
 			target = B214E7BF290498102642CCE31204E0E5 /* WASdkImpl_CN */;
-			targetProxy = 4814BD047A41B10F000A6DE4B638F676 /* PBXContainerItemProxy */;
-		};
-		BA642D64E020121D0D877F55E167E541 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = WASdkIntf_CN;
-			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
-			targetProxy = 6D81F5B650A5E00267F54E185C0F5AFE /* PBXContainerItemProxy */;
-		};
-		CE266A23E36CFCDDF148CC2D4896F712 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = WASdkIntf_CN;
-			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
-			targetProxy = FCC61882DFA34DDA465CB89476D8D936 /* PBXContainerItemProxy */;
-		};
-		CECAA29022A7724B1A68D4B4197F6D7F /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = WASdkIntf_CN;
-			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
-			targetProxy = A7D46BAE721FA71336FDEB851B6FD0BF /* PBXContainerItemProxy */;
-		};
-		DA12A5F1C0E240D0B141F8B2F041AE4D /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = WASdkImpl_CN;
-			target = B214E7BF290498102642CCE31204E0E5 /* WASdkImpl_CN */;
-			targetProxy = 81B3D16817707B2931BBCD8195EC65D5 /* PBXContainerItemProxy */;
-		};
-		E5164BA7B7EC990B7CC3AE01F5631DBA /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = WASdkIntf_CN;
-			target = 5A98CACB3CEB6F66511A8468FF0057C7 /* WASdkIntf_CN */;
-			targetProxy = BEEBF71C6832727F9864E26C7948272A /* PBXContainerItemProxy */;
+			targetProxy = 4324DA8E56B63402853285FD69BDA116 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		04577D4B34684AE347632AFC46110B79 /* Debug */ = {
+		01F198EE7192C5E2EE10900915BCB0B4 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = ED4A7C2897CF0FCB7CDD2B27279736C9 /* WAWechatImpl_CN.debug.xcconfig */;
+			baseConfigurationReference = 6D812DBC55FE404CCA2D554D5F394A2E /* WASdkImpl_CN.debug.xcconfig */;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		1EA6F9D075D3DCE0E3AE436A34C9AF2B /* Debug */ = {
+		0214E3A6939803EB81FCE140EDCF3554 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3914AC0DB5CCD915622BDF00E5D90064 /* WAQQImpl_CN.debug.xcconfig */;
+			baseConfigurationReference = 8EEAD7F0F5860F6984A224DA5D2558FB /* WAQQImpl_CN.debug.xcconfig */;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		350EC7F6594EF00A8A2FEDD00DF24F7E /* Release */ = {
+		1FCE0374261A2F7CBD001921B4BF4BCA /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = AB500BC7A351EFF9227731B49949AD67 /* WAAiHelpImpl_CN.release.xcconfig */;
+			baseConfigurationReference = 64ECB6486B8EA7FF38CDDBC734980DCA /* WAWechatImpl_CN.release.xcconfig */;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -970,15 +1016,131 @@
 			};
 			name = Release;
 		};
-		434B89E03AFC2E0FB9FC20024E4D1FA1 /* Release */ = {
+		23A3B9B8E469A33DFB3F21C1DA081FAC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ADC103AD9EA645FFEBD19FB477934354 /* WAApV2Impl_CN.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		30E0B9EFD9A5C45D0D351231E81B30B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		54E608304D6B15C6DD8E9E6211F2CCDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 63CF03DDCA2FB276F00659B942A3038D /* WASdkIntf_CN.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6CD9E941FA352C3E184B7C1130FEB249 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 524E5BB6068406A14828209C0B119E0C /* WAAiHelpImpl_CN.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7360D9B8186D0241361CEB693FEA7454 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = A8DB141D6F6A33FEF524C670A444F4BC /* Pods-WADemocn.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MACH_O_TYPE = staticlib;
 				OTHER_LDFLAGS = "";
 				OTHER_LIBTOOLFLAGS = "";
@@ -991,96 +1153,51 @@
 			};
 			name = Release;
 		};
-		6731D412C164495C76DB4D0B4F31AD65 /* Debug */ = {
+		7A0AAB0AE6F8BA4634C7BE81B7AAB3AF /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = CAA40A65B2C0D95BE157215B1907791F /* WAApImpl_CN.debug.xcconfig */;
+			baseConfigurationReference = CD08AAB56CFBA2227644956C9BE5D295 /* WASdkIntf_CN.debug.xcconfig */;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		6A3608024638B2853606B9D2B0C84ECB /* Release */ = {
+		7AD93475E940211FCF403D595E6B726C /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 2E25AE1BF6EA6060E9703EB128D0D1F5 /* WASdkImpl_CN.release.xcconfig */;
+			baseConfigurationReference = BE71A739671081A56BFCD1FB1249E344 /* WAWechatImpl_CN.debug.xcconfig */;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		6E8311F8F1D9ED167B3F37DC320B17A2 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6AF8A591FB687B0724142AB0D296BDA5 /* WAWechatImpl_CN.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		6F65A09528931D9F7050EFF4177B2FFB /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3CE3FC3603127801720443FEA1BCB60E /* WASdkImpl_CN.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		7A3A55A1B0021F932D8F542B843CDD69 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0D00044C9F18D5CA6B30FB625DBE78EC /* WAApImpl_CN.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		82095F5FFD38C381BB93F79AAB89A6F0 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = E11205F820527AEAC7AB2CBE65E898A2 /* WASdkIntf_CN.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		91A3C8FC99394B77CB1ECB23DD61D04A /* Debug */ = {
+		7EF1E1974E8435C9FCDA66BE607C21BF /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 577DB6157D0564EA058D52362D7DBC93 /* Pods-WADemocn.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MACH_O_TYPE = staticlib;
 				OTHER_LDFLAGS = "";
 				OTHER_LIBTOOLFLAGS = "";
@@ -1092,13 +1209,16 @@
 			};
 			name = Debug;
 		};
-		99FFC969C2C5C173476D9C5F68F8F31C /* Release */ = {
+		8300DD2D41955456E7C1C1558AF10753 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F4503E4A8942ED56B07065E0C67C26E4 /* WASdkIntf_CN.release.xcconfig */;
+			baseConfigurationReference = BD697DA311ACB2929A3E7C874EC2C8C2 /* WAQQImpl_CN.release.xcconfig */;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -1106,13 +1226,32 @@
 			};
 			name = Release;
 		};
-		A65AA4CE37370D3A1807577CA2D2787A /* Release */ = {
+		8782D78A397CDA73AA8225E646070994 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4F3A184358AFD17750B8D793FA3A6685 /* WAWebPayImpl_CN.release.xcconfig */;
+			baseConfigurationReference = 37152BAF23CF40FD640037AA4E7A8C76 /* WAAiHelpImpl_CN.debug.xcconfig */;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8DF8BAF9B7636861CC897D1C6DB43A80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9E4B719037D03DE70554AF79C5669FC9 /* WAApV2Impl_CN.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -1120,13 +1259,32 @@
 			};
 			name = Release;
 		};
-		B3749C5E18DE9AB42B11360C54E58ADD /* Release */ = {
+		AB682B54DB4F3DDA098768C4EF2528EA /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D1FFF41AAA75747259AC42E41E912B1D /* WAApwImpl_CN.release.xcconfig */;
+			baseConfigurationReference = 8CE0AF2B2A238310BDBBB11D3F1B0069 /* WAGhgpImpl_CN.debug.xcconfig */;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BBEFBD1159E10DF21D2FCFAB8899CAD6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7E7425534300D1AB244C61E1D1567F6B /* WAGhgpImpl_CN.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -1134,7 +1292,24 @@
 			};
 			name = Release;
 		};
-		C352469741B3A74ED19BE4F809ED9D7A /* Debug */ = {
+		BCB89503FFFCCA4BAB32D670AF1845C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D760B81AB8A135783FE3414A41152429 /* WASdkImpl_CN.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F4FF6A0D1970CA9705974E3CB2134802 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -1187,7 +1362,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -1200,147 +1375,23 @@
 			};
 			name = Debug;
 		};
-		CA21DE83DAFB49DA2A221205CCD673C1 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = ECFACB3C3592EE975912F4C2B160015F /* WAQQImpl_CN.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		D70FA62FEF584A48D30D538F3B18DAA6 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 2730FE237750D45A5416D53EC56068B5 /* WAApwImpl_CN.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		EACEC9F75242DCABB42F96A69D885828 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = E73E7B47969602CE35412697F335FABB /* WAAiHelpImpl_CN.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		EBA69F17DD13BDB4E83F3973D4D09466 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = D484B450CEDE30D586962CF7D9782843 /* WAWebPayImpl_CN.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		F26A457E3AE997331A7B7AA0E1DF884C /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"POD_CONFIGURATION_RELEASE=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				SWIFT_VERSION = 5.0;
-				SYMROOT = "${SRCROOT}/../build";
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2A7C53BCF05D2A61125F73E6B0E26E17 /* Build configuration list for PBXAggregateTarget "WAAiHelpImpl_CN" */ = {
+		18E5A4FF268AFEB142D0B5F41F7954FC /* Build configuration list for PBXAggregateTarget "WAGhgpImpl_CN" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				EACEC9F75242DCABB42F96A69D885828 /* Debug */,
-				350EC7F6594EF00A8A2FEDD00DF24F7E /* Release */,
+				AB682B54DB4F3DDA098768C4EF2528EA /* Debug */,
+				BBEFBD1159E10DF21D2FCFAB8899CAD6 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3E6D63D998ACA1576FD81DB4A339A4B1 /* Build configuration list for PBXAggregateTarget "WAApwImpl_CN" */ = {
+		2084EDFCE75244D3149B29F546D24918 /* Build configuration list for PBXNativeTarget "Pods-WADemocn" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				D70FA62FEF584A48D30D538F3B18DAA6 /* Debug */,
-				B3749C5E18DE9AB42B11360C54E58ADD /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		45125737C6E821B1BC7A15876CC15762 /* Build configuration list for PBXAggregateTarget "WAWebPayImpl_CN" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				EBA69F17DD13BDB4E83F3973D4D09466 /* Debug */,
-				A65AA4CE37370D3A1807577CA2D2787A /* Release */,
+				7EF1E1974E8435C9FCDA66BE607C21BF /* Debug */,
+				7360D9B8186D0241361CEB693FEA7454 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1348,62 +1399,62 @@
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				C352469741B3A74ED19BE4F809ED9D7A /* Debug */,
-				F26A457E3AE997331A7B7AA0E1DF884C /* Release */,
+				F4FF6A0D1970CA9705974E3CB2134802 /* Debug */,
+				30E0B9EFD9A5C45D0D351231E81B30B3 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		7519C2C73ED3B132ADCDBC16F7D61203 /* Build configuration list for PBXAggregateTarget "WASdkIntf_CN" */ = {
+		620B4F48CF676B7894ABF0F8A9248F6D /* Build configuration list for PBXAggregateTarget "WAQQImpl_CN" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				82095F5FFD38C381BB93F79AAB89A6F0 /* Debug */,
-				99FFC969C2C5C173476D9C5F68F8F31C /* Release */,
+				0214E3A6939803EB81FCE140EDCF3554 /* Debug */,
+				8300DD2D41955456E7C1C1558AF10753 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		773CD96FE974472456FEAEDBA7610D52 /* Build configuration list for PBXAggregateTarget "WAApImpl_CN" */ = {
+		620B8574E0F943A2612574FFDCE2D768 /* Build configuration list for PBXAggregateTarget "WAAiHelpImpl_CN" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				6731D412C164495C76DB4D0B4F31AD65 /* Debug */,
-				7A3A55A1B0021F932D8F542B843CDD69 /* Release */,
+				8782D78A397CDA73AA8225E646070994 /* Debug */,
+				6CD9E941FA352C3E184B7C1130FEB249 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		853E6A9A11B8A5CD9781787E6777F094 /* Build configuration list for PBXAggregateTarget "WAWechatImpl_CN" */ = {
+		8C50F646E92427EE5645B8EA6681EF4B /* Build configuration list for PBXAggregateTarget "WASdkImpl_CN" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				04577D4B34684AE347632AFC46110B79 /* Debug */,
-				6E8311F8F1D9ED167B3F37DC320B17A2 /* Release */,
+				01F198EE7192C5E2EE10900915BCB0B4 /* Debug */,
+				BCB89503FFFCCA4BAB32D670AF1845C8 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		86E3F9118028792C22ADB50E39ADBB58 /* Build configuration list for PBXNativeTarget "Pods-WADemocn" */ = {
+		9EE6C4CAAD9F07FDC85A930B271B2698 /* Build configuration list for PBXAggregateTarget "WASdkIntf_CN" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				91A3C8FC99394B77CB1ECB23DD61D04A /* Debug */,
-				434B89E03AFC2E0FB9FC20024E4D1FA1 /* Release */,
+				7A0AAB0AE6F8BA4634C7BE81B7AAB3AF /* Debug */,
+				54E608304D6B15C6DD8E9E6211F2CCDD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		9D139245540212588450B9C08925708A /* Build configuration list for PBXAggregateTarget "WASdkImpl_CN" */ = {
+		A62B095BACDCBDC6BCC92AE66B45D8D8 /* Build configuration list for PBXAggregateTarget "WAApV2Impl_CN" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				6F65A09528931D9F7050EFF4177B2FFB /* Debug */,
-				6A3608024638B2853606B9D2B0C84ECB /* Release */,
+				23A3B9B8E469A33DFB3F21C1DA081FAC /* Debug */,
+				8DF8BAF9B7636861CC897D1C6DB43A80 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E7BC90B90193D0DD53D63EAD3180BB19 /* Build configuration list for PBXAggregateTarget "WAQQImpl_CN" */ = {
+		AAB98D2CD3BB47BAA7AC17D4E671772C /* Build configuration list for PBXAggregateTarget "WAWechatImpl_CN" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				1EA6F9D075D3DCE0E3AE436A34C9AF2B /* Debug */,
-				CA21DE83DAFB49DA2A221205CCD673C1 /* Release */,
+				7AD93475E940211FCF403D595E6B726C /* Debug */,
+				1FCE0374261A2F7CBD001921B4BF4BCA /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

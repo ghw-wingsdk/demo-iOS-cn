@@ -45,7 +45,7 @@
     UITapGestureRecognizer *ges = [[UITapGestureRecognizer alloc] initWithTarget:self action:@selector(hiddenKeyboard:)];
     [self addGestureRecognizer:ges];
     
-    CGRect rectStatus = [[UIApplication sharedApplication] statusBarFrame];
+    CGRect rectStatus = [WADemoUtil statusBarFrame];
     CGFloat heightStatus = rectStatus.size.width > rectStatus.size.height ? rectStatus.size.height : rectStatus.size.width;
     
     // titleView
@@ -67,7 +67,6 @@
     [btnBack setTitle:@"<" forState:UIControlStateNormal];
     [btnBack.titleLabel setFont:[UIFont fontWithName:@"Helvetica-Bold" size:25]];
     [btnBack setTintColor:[UIColor whiteColor]];
-    btnBack.adjustsImageWhenDisabled = YES;
     [btnBack addTarget:self action:@selector(buttonEvents:) forControlEvents:UIControlEventTouchUpInside];
     [titleView addSubview:btnBack];
     

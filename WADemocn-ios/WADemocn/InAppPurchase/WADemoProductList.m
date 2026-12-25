@@ -61,7 +61,6 @@ static NSString* productCellIdentifier = @"ProductCellIdentifier";
     [buyBtn setTitle:@"buy" forState:UIControlStateNormal];
     [buyBtn setBackgroundColor:[UIColor lightGrayColor]];
     [buyBtn setTitleColor:[UIColor whiteColor] forState:UIControlStateNormal];
-    [buyBtn setShowsTouchWhenHighlighted:YES];
     [buyBtn setTag:indexPath.row];
     [buyBtn addTarget:self action:@selector(buy:) forControlEvents:UIControlEventTouchUpInside];
     

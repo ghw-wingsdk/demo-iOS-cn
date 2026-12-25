@@ -7,6 +7,7 @@
 //
 
 #import "WADemoListTableView.h"
+#import "WADemoUtil.h"
 
 @interface WADemoListTableView()
 @property(nonatomic,strong)UIView* btnView;
@@ -18,7 +19,7 @@
 -(instancetype)initWithFrame:(CGRect)frame{
     self = [super initWithFrame:frame];
     if (self) {
-        UIViewController *rootController = [[UIApplication sharedApplication] keyWindow].rootViewController;
+        UIViewController *rootController = [WADemoUtil getCurrentVC];
         
         _heightForContentView = frame.size.height;
         _heightForHearder = 100;
@@ -48,7 +49,7 @@
     self = [super init];
     if (self) {
         
-        UIViewController *rootController = [[UIApplication sharedApplication] keyWindow].rootViewController;
+        UIViewController *rootController = [WADemoUtil getCurrentVC];
         
         _heightForContentView = 250;
         _heightForHearder = 100;
@@ -211,7 +212,6 @@
     
     CGRect frame = CGRectMake(space, top, btnWidth, btnHeight);
     _leftBtn.frame = frame;
-    [_leftBtn setShowsTouchWhenHighlighted:YES];
     _leftBtn.backgroundColor = _subjectColor;
     
     if (!_rightBtn) {
@@ -221,7 +221,6 @@
     
     frame.origin.x = space + btnWidth + space;
     _rightBtn.frame = frame;
-    [_rightBtn setShowsTouchWhenHighlighted:YES];
     _rightBtn.backgroundColor = _subjectColor;
     
     

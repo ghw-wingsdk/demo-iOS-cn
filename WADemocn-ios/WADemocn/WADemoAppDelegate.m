@@ -20,12 +20,11 @@
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     // Override point for customization after application launch.
     
-//    [WACoreProxy init];
+    [WACoreProxy setSDKType:WA_SDK_TYPE_CN];
     [WACoreProxy initWithCompletionHandler:^{
         NSLog(@"初始化完成====");
 
         [WACoreProxy setDebugMode:YES];
-        [WACoreProxy setSDKType:WA_SDK_TYPE_CN];
         [WACoreProxy initAppEventTracker];
         [WAPayProxy init4Iap];
 
@@ -102,7 +101,8 @@
 - (BOOL)application:(UIApplication *)application continueUserActivity:(NSUserActivity *)userActivity restorationHandler:(void (^)(NSArray<id<UIUserActivityRestoring>> * _Nullable))restorationHandler {
     if ([userActivity.activityType isEqualToString:NSUserActivityTypeBrowsingWeb]) {
         NSURL *url = userActivity.webpageURL;
-       // TODO 根据需求进行处理
+        // TODO 根据需求进行处理（消除未使用变量告警，保留取值以便后续接入）
+        (void)url;
     }
       // TODO 根据需求进行处理
 	
@@ -137,10 +137,10 @@
     // Called when the application is about to terminate. Save data if appropriate. See also applicationDidEnterBackground:.
 }
 //
-- (BOOL)application:(UIApplication *)application openURL:(NSURL *)url sourceApplication:(NSString *)sourceApplication annotation:(id)annotation {
-    
-    return [WACoreProxy application:application openURL:url sourceApplication:sourceApplication annotation:annotation];
-}
+//- (BOOL)application:(UIApplication *)application openURL:(NSURL *)url sourceApplication:(NSString *)sourceApplication annotation:(id)annotation {
+//
+//    return [WACoreProxy application:application openURL:url sourceApplication:sourceApplication annotation:annotation];
+//}
 
 - (BOOL)application:(UIApplication *)app openURL:(NSURL *)url options:(NSDictionary<UIApplicationOpenURLOptionsKey,id> *)options
 {

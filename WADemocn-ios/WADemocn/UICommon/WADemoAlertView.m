@@ -201,31 +201,8 @@
 
 -(UIViewController *)getCurrentVC
 {
-    UIViewController *result = nil;
-    
-    UIWindow* window = (UIWindow*)[[UIApplication sharedApplication] keyWindow];
-    if (window.windowLevel != UIWindowLevelNormal)
-    {
-        NSArray *windows = [[UIApplication sharedApplication] windows];
-        for(UIWindow* tmpWin in windows)
-        {
-            if (tmpWin.windowLevel == UIWindowLevelNormal)
-            {
-                window = tmpWin;
-                break;
-            }
-        }
-    }
-    
-    UIView *frontView = [[window subviews] objectAtIndex:0];
-    id nextResponder = [frontView nextResponder];
-    
-    if ([nextResponder isKindOfClass:[UIViewController class]])
-        result = nextResponder;
-    else
-        result = window.rootViewController;
-    
-    return result;
+    // keyWindow/windows 在 Scene 生命周期下均已弃用，统一复用 WADemoUtil 实现
+    return [WADemoUtil getCurrentVC];
 }
 
 -(void)dealloc{

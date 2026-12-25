@@ -1,62 +1,55 @@
 PODS:
-  - WAAiHelpImpl_CN (2.9.0):
+  - WAAiHelpImpl_CN (3.0.0):
     - WASdkImpl_CN
     - WASdkIntf_CN
-  - WAApImpl_CN (2.9.0):
+  - WAApV2Impl_CN (3.0.0):
     - WASdkImpl_CN
     - WASdkIntf_CN
-  - WAApwImpl_CN (2.1.0):
+  - WAGhgpImpl_CN (3.0.0):
     - WASdkImpl_CN
     - WASdkIntf_CN
-  - WAQQImpl_CN (2.9.0)
-  - WASdkImpl_CN (2.9.1):
+  - WAQQImpl_CN (3.0.0)
+  - WASdkImpl_CN (3.0.0):
     - WASdkIntf_CN
-  - WASdkIntf_CN (2.9.1)
-  - WAWebPayImpl_CN (2.9.0):
-    - WASdkImpl_CN
-    - WASdkIntf_CN
-  - WAWechatImpl_CN (2.9.0):
+  - WASdkIntf_CN (3.0.0)
+  - WAWechatImpl_CN (3.0.0):
     - WASdkImpl_CN
     - WASdkIntf_CN
 
 DEPENDENCIES:
   - WAAiHelpImpl_CN
-  - WAApImpl_CN
-  - WAApwImpl_CN
+  - WAApV2Impl_CN
+  - WAGhgpImpl_CN
   - WAQQImpl_CN
   - WASdkImpl_CN
   - WASdkIntf_CN
-  - WAWebPayImpl_CN
   - WAWechatImpl_CN
 
 SPEC REPOS:
   http://repo.wingsdk.cn:8082/r/WAAiHelpImpl_CN.git:
     - WAAiHelpImpl_CN
-  http://repo.wingsdk.cn:8082/r/WAApImpl_CN.git:
-    - WAApImpl_CN
-  http://repo.wingsdk.cn:8082/r/WAApwImpl_CN.git:
-    - WAApwImpl_CN
+  http://repo.wingsdk.cn:8082/r/WAApV2Impl_CN.git:
+    - WAApV2Impl_CN
+  http://repo.wingsdk.cn:8082/r/WAGhgpImpl_CN.git:
+    - WAGhgpImpl_CN
   http://repo.wingsdk.cn:8082/r/WAQQImpl_CN.git:
     - WAQQImpl_CN
   http://repo.wingsdk.cn:8082/r/WASdkImpl_CN.git:
     - WASdkImpl_CN
   http://repo.wingsdk.cn:8082/r/WASdkIntf_CN.git:
     - WASdkIntf_CN
-  http://repo.wingsdk.cn:8082/r/WAWebPayImpl_CN.git:
-    - WAWebPayImpl_CN
   http://repo.wingsdk.cn:8082/r/WAWechatImpl_CN.git:
     - WAWechatImpl_CN
 
 SPEC CHECKSUMS:
-  WAAiHelpImpl_CN: aa44f7429c38d54e4da7de139232ef2e41ac92ca
-  WAApImpl_CN: 075e1c5ef8f2297a40addac204bde61d76f6cf12
-  WAApwImpl_CN: fbbea887a06a6a5abcda3977f6b3e3e58ffb9484
-  WAQQImpl_CN: c1fe17f934d17dc9071934857a1e9040a6a3e400
-  WASdkImpl_CN: b48ae34b129055dd595334f10ea4dcad40d02775
-  WASdkIntf_CN: 33680aca96bc334af120a67bf934d6add3a41d5d
-  WAWebPayImpl_CN: 5d915ca14529dce9f1a075798cf438ea460c1c21
-  WAWechatImpl_CN: cdfd732270b9891e405af34ad19429ed2aac3a46
+  WAAiHelpImpl_CN: cac6bccea26a2799b6c7d12c10b03a3bd3383a54
+  WAApV2Impl_CN: 66a4a3dd6c7acc92f5d4e9c157dfdef11587d16f
+  WAGhgpImpl_CN: a4f9d9870ca2b789745ec3a8453fbfb4b068d1ae
+  WAQQImpl_CN: c33ca1da4ffee9be55700d379d9f8abb3eca30ed
+  WASdkImpl_CN: 19bea623f245349b57daa149ae1ea97ac8dde3ff
+  WASdkIntf_CN: a6bb735e6104643828b7a78260f59fb029044702
+  WAWechatImpl_CN: 097ef5e02102f22756864de583f41af95f835081
 
-PODFILE CHECKSUM: 49300a54c6d3adc0e438578965150a0b4198b2cf
+PODFILE CHECKSUM: 4f5356a380af86c9cfcb307ffd316c46522613d1
 
-COCOAPODS: 1.15.2
+COCOAPODS: 1.16.2

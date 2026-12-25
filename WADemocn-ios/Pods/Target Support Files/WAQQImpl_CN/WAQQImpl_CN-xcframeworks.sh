@@ -17,10 +17,16 @@ RSYNC_PROTECT_TMP_FILES=(--filter "P .*.??????")
 variant_for_slice()
 {
   case "$1" in
-  "TencentOpenAPI.xcframework/ios-arm64_armv7")
+  "TencentOpenAPI.xcframework/ios-arm64")
     echo ""
     ;;
-  "TencentOpenAPI.xcframework/ios-arm64_i386_x86_64-simulator")
+  "TencentOpenAPI.xcframework/ios-arm64_x86_64-simulator")
+    echo "simulator"
+    ;;
+  "WAQQImpl.xcframework/ios-arm64")
+    echo ""
+    ;;
+  "WAQQImpl.xcframework/ios-arm64_x86_64-simulator")
     echo "simulator"
     ;;
   esac
@@ -29,11 +35,17 @@ variant_for_slice()
 archs_for_slice()
 {
   case "$1" in
-  "TencentOpenAPI.xcframework/ios-arm64_armv7")
-    echo "arm64 armv7"
+  "TencentOpenAPI.xcframework/ios-arm64")
+    echo "arm64"
     ;;
-  "TencentOpenAPI.xcframework/ios-arm64_i386_x86_64-simulator")
-    echo "arm64 i386 x86_64"
+  "TencentOpenAPI.xcframework/ios-arm64_x86_64-simulator")
+    echo "arm64 x86_64"
+    ;;
+  "WAQQImpl.xcframework/ios-arm64")
+    echo "arm64"
+    ;;
+  "WAQQImpl.xcframework/ios-arm64_x86_64-simulator")
+    echo "arm64 x86_64"
     ;;
   esac
 }
@@ -117,5 +129,6 @@ install_xcframework() {
   echo "Copied $source to $destination"
 }
 
-install_xcframework "${PODS_ROOT}/WAQQImpl_CN/frameworks/TencentOpenAPI.xcframework" "WAQQImpl_CN" "framework" "ios-arm64_armv7" "ios-arm64_i386_x86_64-simulator"
+install_xcframework "${PODS_ROOT}/WAQQImpl_CN/frameworks/TencentOpenAPI.xcframework" "WAQQImpl_CN" "framework" "ios-arm64" "ios-arm64_x86_64-simulator"
+install_xcframework "${PODS_ROOT}/WAQQImpl_CN/frameworks/WAQQImpl.xcframework" "WAQQImpl_CN" "framework" "ios-arm64" "ios-arm64_x86_64-simulator"
 

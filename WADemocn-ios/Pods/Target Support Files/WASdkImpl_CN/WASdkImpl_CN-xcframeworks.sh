@@ -17,6 +17,12 @@ RSYNC_PROTECT_TMP_FILES=(--filter "P .*.??????")
 variant_for_slice()
 {
   case "$1" in
+  "AFNetworking.xcframework/ios-arm64")
+    echo ""
+    ;;
+  "AFNetworking.xcframework/ios-arm64_x86_64-simulator")
+    echo "simulator"
+    ;;
   "Didomi.xcframework/ios-arm64")
     echo ""
     ;;
@@ -29,12 +35,48 @@ variant_for_slice()
   "Didomi.xcframework/tvos-arm64_x86_64-simulator")
     echo "simulator"
     ;;
+  "Didomi.xcframework/xros-arm64")
+    echo ""
+    ;;
+  "Didomi.xcframework/xros-arm64_x86_64-simulator")
+    echo "simulator"
+    ;;
+  "FMDB.xcframework/ios-arm64")
+    echo ""
+    ;;
+  "FMDB.xcframework/ios-arm64_x86_64-simulator")
+    echo "simulator"
+    ;;
+  "Toast.xcframework/ios-arm64")
+    echo ""
+    ;;
+  "Toast.xcframework/ios-arm64_x86_64-simulator")
+    echo "simulator"
+    ;;
+  "WACommon.xcframework/ios-arm64")
+    echo ""
+    ;;
+  "WACommon.xcframework/ios-arm64_x86_64-simulator")
+    echo "simulator"
+    ;;
+  "WASdkImpl.xcframework/ios-arm64")
+    echo ""
+    ;;
+  "WASdkImpl.xcframework/ios-arm64_x86_64-simulator")
+    echo "simulator"
+    ;;
   esac
 }
 
 archs_for_slice()
 {
   case "$1" in
+  "AFNetworking.xcframework/ios-arm64")
+    echo "arm64"
+    ;;
+  "AFNetworking.xcframework/ios-arm64_x86_64-simulator")
+    echo "arm64 x86_64"
+    ;;
   "Didomi.xcframework/ios-arm64")
     echo "arm64"
     ;;
@@ -45,6 +87,36 @@ archs_for_slice()
     echo "arm64"
     ;;
   "Didomi.xcframework/tvos-arm64_x86_64-simulator")
+    echo "arm64 x86_64"
+    ;;
+  "Didomi.xcframework/xros-arm64")
+    echo "arm64"
+    ;;
+  "Didomi.xcframework/xros-arm64_x86_64-simulator")
+    echo "arm64 x86_64"
+    ;;
+  "FMDB.xcframework/ios-arm64")
+    echo "arm64"
+    ;;
+  "FMDB.xcframework/ios-arm64_x86_64-simulator")
+    echo "arm64 x86_64"
+    ;;
+  "Toast.xcframework/ios-arm64")
+    echo "arm64"
+    ;;
+  "Toast.xcframework/ios-arm64_x86_64-simulator")
+    echo "arm64 x86_64"
+    ;;
+  "WACommon.xcframework/ios-arm64")
+    echo "arm64"
+    ;;
+  "WACommon.xcframework/ios-arm64_x86_64-simulator")
+    echo "arm64 x86_64"
+    ;;
+  "WASdkImpl.xcframework/ios-arm64")
+    echo "arm64"
+    ;;
+  "WASdkImpl.xcframework/ios-arm64_x86_64-simulator")
     echo "arm64 x86_64"
     ;;
   esac
@@ -129,5 +201,10 @@ install_xcframework() {
   echo "Copied $source to $destination"
 }
 
+install_xcframework "${PODS_ROOT}/WASdkImpl_CN/frameworks/AFNetworking.xcframework" "WASdkImpl_CN" "framework" "ios-arm64" "ios-arm64_x86_64-simulator"
 install_xcframework "${PODS_ROOT}/WASdkImpl_CN/frameworks/Didomi.xcframework" "WASdkImpl_CN" "framework" "ios-arm64" "ios-arm64_x86_64-simulator"
+install_xcframework "${PODS_ROOT}/WASdkImpl_CN/frameworks/FMDB.xcframework" "WASdkImpl_CN" "framework" "ios-arm64" "ios-arm64_x86_64-simulator"
+install_xcframework "${PODS_ROOT}/WASdkImpl_CN/frameworks/Toast.xcframework" "WASdkImpl_CN" "framework" "ios-arm64" "ios-arm64_x86_64-simulator"
+install_xcframework "${PODS_ROOT}/WASdkImpl_CN/frameworks/WACommon.xcframework" "WASdkImpl_CN" "framework" "ios-arm64" "ios-arm64_x86_64-simulator"
+install_xcframework "${PODS_ROOT}/WASdkImpl_CN/frameworks/WASdkImpl.xcframework" "WASdkImpl_CN" "framework" "ios-arm64" "ios-arm64_x86_64-simulator"
 

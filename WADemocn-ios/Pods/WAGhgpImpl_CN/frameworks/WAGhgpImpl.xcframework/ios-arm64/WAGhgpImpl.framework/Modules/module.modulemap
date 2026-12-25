@@ -1,0 +1,6 @@
+framework module WAGhgpImpl {
+  umbrella header "WAGhgpImpl.h"
+  export *
+
+  module * { export * }
+}

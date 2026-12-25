@@ -1,0 +1,36 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target x86_64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name WAApV2Impl
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+import Foundation
+import StoreKit
+import Swift
+import UIKit
+@_exported import WAApV2Impl
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @available(iOS 15.0, *)
+@objc(WASToreKit2Service) final public class WASToreKit2Service : ObjectiveC::NSObject {
+  @objc public static let shared: WAApV2Impl::WASToreKit2Service
+  @objc deinit
+  @objc final public func fetchProducts(_ productIds: [Swift::String], completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func purchase(_ productId: Swift::String, appAccountToken: Swift::String?, completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func unfinishedTransactions(_ completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func purchaseHistory(_ completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func restorePurchases(_ completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func subscriptionStatus(forProductId productId: Swift::String, completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func currentEntitlements(_ completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func beginRefundRequest(forTransactionId transactionId: Swift::UInt64, in scene: UIKit::UIWindowScene, completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @available(iOS 16.0, *)
+  @objc final public func checkPreorderUser(completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func showManageSubscriptions(in scene: UIKit::UIWindowScene, completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @available(iOS 16.0, *)
+  @objc final public func presentOfferCodeRedeemSheet(in scene: UIKit::UIWindowScene, completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func isEligibleForIntroOffer(forProductId productId: Swift::String, completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @available(iOS 16.0, *)
+  @objc final public func appTransactionJWS(_ completion: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func startTransactionUpdates(withHandler handler: @escaping ([Swift::String : Any]) -> Swift::Void)
+  @objc final public func stopTransactionUpdates()
+  @objc final public func finishTransaction(_ transactionId: Swift::UInt64)
+}

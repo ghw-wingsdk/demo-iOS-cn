@@ -1,26 +1,15 @@
-platform :ios, '7.0'
+platform :ios, '16.0'
 workspace 'Workspace.xcworkspace'
-#source 'http://172.16.100.58:7070/r/WASdkIntf_CN.git'
-#source 'http://172.16.100.58:7070/r/WASdkImpl_CN.git'
-#source 'http://172.16.100.58:7070/r/WAApwImpl_CN.git'
-#source 'http://172.16.100.58:7070/r/WAApImpl_CN.git'
-#source 'http://172.16.100.58:7070/r/WAWebPayImpl_CN.git'
-#source 'http://172.16.100.58:7070/r/WAWechatImpl_CN.git'
-#source 'http://172.16.100.58:7070/r/WAAiHelpImpl_CN.git'
-#source 'http://172.16.100.58:7070/r/WAQQImpl_CN.git'
-#source 'http://172.16.100.58:7070/r/WAPushImpl_CN.git'
-
-
 
 
    source 'http://repo.wingsdk.cn:8082/r/WASdkIntf_CN.git'
    source 'http://repo.wingsdk.cn:8082/r/WASdkImpl_CN.git'
-   source 'http://repo.wingsdk.cn:8082/r/WAApwImpl_CN.git'
-   source 'http://repo.wingsdk.cn:8082/r/WAApImpl_CN.git'
-   source 'http://repo.wingsdk.cn:8082/r/WAWebPayImpl_CN.git'
+   source 'http://repo.wingsdk.cn:8082/r/WAApV2Impl_CN.git'
    source 'http://repo.wingsdk.cn:8082/r/WAWechatImpl_CN.git'
    source 'http://repo.wingsdk.cn:8082/r/WAAiHelpImpl_CN.git'
    source 'http://repo.wingsdk.cn:8082/r/WAQQImpl_CN.git'
+   source 'http://repo.wingsdk.cn:8082/r/WAPushImpl_CN.git'
+   source 'http://repo.wingsdk.cn:8082/r/WAGhgpImpl_CN.git'
 
 
 target "WADemocn" do
@@ -30,14 +19,12 @@ target "WADemocn" do
 
  pod 'WASdkIntf_CN'
  pod 'WASdkImpl_CN'
- pod 'WAApImpl_CN'
- pod 'WAApwImpl_CN'
- pod 'WAWebPayImpl_CN'
+ pod 'WAApV2Impl_CN'
+ pod 'WAGhgpImpl_CN'
  pod 'WAWechatImpl_CN'
  pod 'WAAiHelpImpl_CN'
  pod 'WAQQImpl_CN'
-
-
+ 
 
 
 

@@ -33,7 +33,6 @@
     [self setTitleColor:[UIColor blackColor] forState:UIControlStateNormal];
     [self setTitleColor:[UIColor orangeColor] forState:UIControlStateSelected];
     self.titleLabel.adjustsFontSizeToFitWidth = YES;
-    [self setShowsTouchWhenHighlighted:YES];
     self.layer.masksToBounds = YES;
     self.layer.cornerRadius = 5;
 }

@@ -101,9 +101,10 @@
         return;
     }
     
-    CGRect rectStatus = [[UIApplication sharedApplication] statusBarFrame];
+    CGRect rectStatus = [WADemoUtil statusBarFrame];
     CGFloat heightStatus = rectStatus.size.width > rectStatus.size.height ? rectStatus.size.height : rectStatus.size.width;
     _naviHeight = 44;
+    self.backgroundColor = [UIColor whiteColor];
     
     _naviBar = [[UIView alloc]init];
     _naviBar.frame = CGRectMake(0, heightStatus, self.frame.size.width, _naviHeight);
@@ -118,13 +119,13 @@
     _titleLable.textAlignment = NSTextAlignmentCenter;
     _titleLable.text = _title;
     _titleLable.adjustsFontSizeToFitWidth = YES;
-    _backBtn = [[UIButton alloc]init];
-    [_naviBar addSubview:_backBtn];
+    // 返回按钮统一由 addBackBtn 创建，避免此处先放一个空白 UIButton 后又把它覆盖掉
+    [self addBackBtn];
     
     NSMutableArray* m_btns = [NSMutableArray arrayWithArray:_btns];
     NSMutableArray* m_btnLayout = [NSMutableArray arrayWithArray:_btnLayout];
     _scrollView = [[WADemoScrollView alloc]initWithFrame:CGRectMake(0, _naviBar.frame.origin.y + _naviBar.frame.size.height,
-                                                                    self.bounds.size.width, self.bounds.size.height - _naviHeight)
+                                                                    self.bounds.size.width, self.bounds.size.height - heightStatus - _naviHeight)
                                                     btns:m_btns btnLayout:m_btnLayout];
     
     [self addSubview:_scrollView];
@@ -132,17 +133,20 @@
 }
 
 -(void)addBackBtn{
-    if (_hasBackBtn) {
+    // hasBackBtn 可能早于 btns/btnLayout 设置，此时 _naviBar 尚未创建，
+    // 不在此处抛异常也不丢配置，等 initUI 重建导航栏后会再次调用本方法
+    if (!_hasBackBtn || !_naviBar) {
+        return;
+    }
+    if (!_backBtn) {
         _backBtn = [[UIButton alloc]init];
         [_backBtn addTarget:self action:@selector(removeView) forControlEvents:UIControlEventTouchUpInside];
         [_backBtn setTitle:@"<" forState:UIControlStateNormal];
         [_backBtn.titleLabel setFont:[UIFont fontWithName:@"Helvetica-Bold" size:25]];
         [_backBtn setTintColor:[UIColor whiteColor]];
-        _backBtn.adjustsImageWhenDisabled = YES;
-        [_naviBar addSubview:_backBtn];
-        _backBtn.frame = CGRectMake(0, 0, _naviHeight, _naviHeight);
     }
-    
+    [_naviBar addSubview:_backBtn];
+    _backBtn.frame = CGRectMake(0, 0, _naviHeight, _naviHeight);
 }
 #pragma btn action
 -(void)removeView{
@@ -153,7 +157,7 @@
     __weak WADemoNaviView* weakSelf = self;
     
     [UIView animateWithDuration:.2 animations:^{
-        frame.origin.x = [UIScreen mainScreen].bounds.size.width;
+        frame.origin.x = weakSelf.superview.bounds.size.width > 0 ? weakSelf.superview.bounds.size.width : [UIScreen mainScreen].bounds.size.width;
         weakSelf.frame = frame;
     } completion:^(BOOL finished) {
         [weakSelf removeFromSuperview];
@@ -177,14 +181,14 @@
     }
     
     self.frame = self.superview.bounds;
-    CGRect rectStatus = [[UIApplication sharedApplication] statusBarFrame];
+    CGRect rectStatus = [WADemoUtil statusBarFrame];
     CGFloat heightStatus = rectStatus.size.width > rectStatus.size.height ? rectStatus.size.height : rectStatus.size.width;
     
     _naviBar.frame = CGRectMake(0, heightStatus, self.bounds.size.width, _naviHeight);
     _titleLable.frame = _naviBar.bounds;
     
     _scrollView.frame = CGRectMake(0, _naviBar.frame.origin.y + _naviBar.frame.size.height,
-                                   self.bounds.size.width, self.bounds.size.height - _naviHeight);
+                                   self.bounds.size.width, self.bounds.size.height - heightStatus - _naviHeight);
     [_scrollView deviceOrientationDidChange];
 }
 

@@ -10,6 +10,7 @@
 #import "WADemoCNMainUI.h"
 #import "WADemoAlertView.h"
 #import <Toast/Toast.h>
+#import "WADemoUtil.h"
 
 @interface WADemoViewController ()
 {
@@ -46,7 +47,7 @@
             //建议status为1，也就是第一次弹框同意后再调用TTA
             if(status==1){
                 [WAUserProxy openTTAAuthorizationWithCompletionHandler:^(NSError *error, NSUInteger status) {
-                    NSLog(@"状态=======%ld",status);
+                    
                 }];
             }
   
@@ -68,8 +69,10 @@
 //    [self.view addSubview:mainUI];
     CGFloat width = self.view.bounds.size.width;
     CGFloat height = self.view.bounds.size.height;
-    if (((self.interfaceOrientation == UIInterfaceOrientationPortrait || self.interfaceOrientation == UIInterfaceOrientationPortraitUpsideDown) && width > height)
-        || ((self.interfaceOrientation == UIInterfaceOrientationLandscapeLeft || self.interfaceOrientation == UIInterfaceOrientationLandscapeRight) && width < height))
+    // interfaceOrientation 已弃用，统一从 WADemoUtil 取当前前台 scene 的方向
+    UIInterfaceOrientation orientation = [WADemoUtil currentInterfaceOrientation];
+    if (((orientation == UIInterfaceOrientationPortrait || orientation == UIInterfaceOrientationPortraitUpsideDown) && width > height)
+        || ((orientation == UIInterfaceOrientationLandscapeLeft || orientation == UIInterfaceOrientationLandscapeRight) && width < height))
     {
         width = self.view.bounds.size.height;
         height = self.view.bounds.size.width;
@@ -90,8 +93,7 @@
 
 #pragma mark delegate  GHWLoginViewControllerDelegate
 -(void)loginViewDidCancel:(WALoginResult *)result{
-    UIAlertView* alert = [[UIAlertView alloc]initWithTitle:@"取消登录" message:[NSString stringWithFormat:@"用户取消登录 登录平台:%@",result.platform] delegate:nil cancelButtonTitle:@"Sure" otherButtonTitles:nil];
-    [alert show];
+    [WADemoUtil showAlertWithTitle:@"取消登录" message:[NSString stringWithFormat:@"用户取消登录 登录平台:%@",result.platform]];
 }
 
 -(void)loginViewDidCompleteWithResult:(WALoginResult *)result{
@@ -117,6 +119,12 @@
     [alert show];
 }
 
+// 补齐 WAAcctManagerDelegate 缺失的实名认证回调实现，消除 does not conform to protocol 警告
+-(void)realNameAuthtDidCompleteWithResult:(WACertificationInfo*)certificationInfo{
+    WADemoAlertView* alert = [[WADemoAlertView alloc]initWithTitle:@"实名认证完成" message:[NSString stringWithFormat:@"certificationInfo:%@",certificationInfo] cancelButtonTitle:@"Sure" otherButtonTitles:nil block:nil];
+    [alert show];
+}
+
 -(void)bindAccountDidCompleteWithResult:(WABindingResult*)bindResult{
 
 	WALog(@"绑定成功了========");
@@ -125,9 +133,15 @@
 	
 }
 
-- (void)didRotateFromInterfaceOrientation:(UIInterfaceOrientation)fromInterfaceOrientation
+- (void)viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator
 {
-    [maincnUI deviceOrientationDidChange];
+    [super viewWillTransitionToSize:size withTransitionCoordinator:coordinator];
+    // didRotateFromInterfaceOrientation 已弃用，改在旋转动画完成后再触发重排
+    __weak typeof(self) weakSelf = self;
+    [coordinator animateAlongsideTransition:nil completion:^(id<UIViewControllerTransitionCoordinatorContext> context) {
+        __strong typeof(self) strongSelf = weakSelf;
+        [strongSelf->maincnUI deviceOrientationDidChange];
+    }];
 }
 
 @end

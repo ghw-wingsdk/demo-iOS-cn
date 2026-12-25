@@ -49,30 +49,33 @@
 	
 	
 	[WAPayProxy queryChannelProduct:@"APPLE" callBackBlock:^(NSArray<WAChannelProduct *> *channelProductsArray, NSError *error) {
+		// block 隐式持有 self 会产生警告，改用 weak/strong 引用
+		__weak typeof(self) weakSelf = self;
+		__strong typeof(self) strongSelf = weakSelf;
 		if (!error) {
 			
-			productList = [[WADemoProductList alloc]initWithFrame:self.scrollView.bounds];
-			productList.goToType = GoToTypeWA;
-			productList.products = Inventory;
-			productList.channelProducts=channelProductsArray;
-			[self.scrollView addSubview:productList];
+			strongSelf->productList = [[WADemoProductList alloc]initWithFrame:strongSelf.scrollView.bounds];
+			strongSelf->productList.goToType = GoToTypeWA;
+			strongSelf->productList.products = Inventory;
+			strongSelf->productList.channelProducts=channelProductsArray;
+			[strongSelf.scrollView addSubview:strongSelf->productList];
 			
 		}else{
 			
-			productList = [[WADemoProductList alloc]initWithFrame:self.scrollView.bounds];
-				productList.goToType = GoToTypeWA;
-				productList.products = Inventory;
-				[self.scrollView addSubview:productList];
+			strongSelf->productList = [[WADemoProductList alloc]initWithFrame:strongSelf.scrollView.bounds];
+				strongSelf->productList.goToType = GoToTypeWA;
+				strongSelf->productList.products = Inventory;
+				[strongSelf.scrollView addSubview:strongSelf->productList];
 		}
 	}];
 
 	
 	
     
-//    productList = [[WADemoProductList alloc]initWithFrame:self.scrollView.bounds];
+//    productList = [[WADemoProductList alloc]initWithFrame:weakSelf.scrollView.bounds];
 //    productList.goToType = GoToTypeWA;
 //    productList.products = Inventory;
-//    [self.scrollView addSubview:productList];
+//    [weakSelf.scrollView addSubview:productList];
 }
 
 -(void)queryInventoryDidFailWithError:(NSError*)error{

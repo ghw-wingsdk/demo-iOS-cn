@@ -106,7 +106,6 @@ static const NSString *kRandomAlphabet = @"abcdefghijklmnopqrstuvwxyzABCDEFGHIJK
         [button setBackgroundImage:bgHighlighted forState:UIControlStateHighlighted];
         button.titleLabel.font = [UIFont fontWithName:@"Arial" size:15];//Helvetica-Bold
         button.titleLabel.adjustsFontSizeToFitWidth = YES;
-        [button setShowsTouchWhenHighlighted:YES];
         button.layer.cornerRadius = 5;
         button.layer.masksToBounds = YES;
         [button addTarget:self action:@selector(buttonEvents:) forControlEvents:UIControlEventTouchUpInside];
@@ -179,14 +178,8 @@ static const NSString *kRandomAlphabet = @"abcdefghijklmnopqrstuvwxyzABCDEFGHIJK
         [button setTitle:[button titleForState:UIControlStateSelected] forState:UIControlStateNormal];
         [button setTitle:titleNormal forState:UIControlStateSelected];
     }
-    else if (tag == 2) // 应用墙
+    else if (tag == 2) // 应用墙（WAApwImpl 已废弃，仅保留按钮选中态切换）
     {
-        if (button.isSelected)
-            [WAApwProxy hideEntryFlowIcon];
-            
-        else
-            [WAApwProxy showEntryFlowIcon];
-        
         button.selected = !button.isSelected;
     }
     else if ([titleStr isEqualToString:@"登录"]) // 登录
@@ -249,7 +242,9 @@ static const NSString *kRandomAlphabet = @"abcdefghijklmnopqrstuvwxyzABCDEFGHIJK
     else if ([titleStr isEqualToString:@"闪退测试"]) // 闪退测试
     {
         NSArray* array = [NSArray array];
-        int i = (int)array[1];
+        // 保留原意：刻意越界取元素触发崩溃；先取 id 再 intValue 以消除 int 直接转型 id 的警告
+        id obj = array[1];
+        int i = [obj intValue];
         NSLog(@"%d",i);
     }else if ([titleStr isEqualToString:@"进入客服"]) // 进入客服
     {
@@ -320,13 +315,12 @@ static const NSString *kRandomAlphabet = @"abcdefghijklmnopqrstuvwxyzABCDEFGHIJK
 			for (int i = 0; i < kRandomLength; i++) {
 				[randomString appendFormat: @"%C", [kRandomAlphabet characterAtIndex:arc4random_uniform((u_int32_t)[kRandomAlphabet length])]];
 			}
-			
+
 			[WACoreProxy setClientId:randomString];
 			[self makeToast:randomString duration:2 position:CSToastPositionCenter];
 
-			
-			WALog(@"设置随机吗")
-			
+			WALog(@"设置随机吗");
+
 		}else if([titleStr isEqualToString:@"单独账号绑定页"]){
 
 			if ([WAUserProxy canOpenAccoutbind]) {
@@ -452,10 +446,6 @@ static const NSString *kRandomAlphabet = @"abcdefghijklmnopqrstuvwxyzABCDEFGHIJK
             [setting setObject:@"0" forKey:@"com.winganalytics.sdk:privacyIsAgree"];
             [setting synchronize];
             
- 
-            
-            
-            
         }else if([titleStr isEqualToString:@"删除苹果授权"]){
 
             [WAUserProxy deleteAccounAuthorizationWithPlatform:WA_PLATFORM_QQ completeBlock:^(NSError *error, WADeleteRequestModel *deleteResult) {
@@ -529,10 +519,13 @@ static const NSString *kRandomAlphabet = @"abcdefghijklmnopqrstuvwxyzABCDEFGHIJK
         NSString * deletedata= result.delete_date;
         
         
-        UIAlertView* alert = [[UIAlertView alloc]initWithTitle:@"cp回掉状态" message:[NSString stringWithFormat:@"userid=%@,删除日期=%@,登录平台=%@",userid,deletedata,result.platform] delegate:nil cancelButtonTitle:@"Sure" otherButtonTitles:nil];
-        [alert show];
         
-
+        UIAlertController *alertController = [UIAlertController alertControllerWithTitle:@"cp回掉状态" message:[NSString stringWithFormat:@"userid=%@,删除日期=%@,登录平台=%@",userid,deletedata,result.platform] preferredStyle:UIAlertControllerStyleAlert];
+        UIAlertAction *cancelAction = [UIAlertAction actionWithTitle:@"Sure" style:UIAlertActionStyleCancel handler:^(UIAlertAction * _Nonnull action) {
+            // 用户点击了取消按钮
+        }];
+        [alertController addAction:cancelAction];
+        [[WADemoUtil getCurrentVC] presentViewController:alertController animated:YES completion:nil];
 
     }else{
         [self showToastMessage:@"loginDidFailWithError"];

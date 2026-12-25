@@ -46,7 +46,7 @@
 -(instancetype)initWithNaviHeight:(float)naviHeight eventName:(NSString*)eventName{
     self = [super init];
     if (self) {
-        CGRect rectStatus = [[UIApplication sharedApplication] statusBarFrame];
+        CGRect rectStatus = [WADemoUtil statusBarFrame];
         CGFloat heightStatus = rectStatus.size.width > rectStatus.size.height ? rectStatus.size.height : rectStatus.size.width;
         self.naviHeight = naviHeight + heightStatus;
         self.eventName = eventName;
@@ -172,7 +172,8 @@ GHWEventTableViewChannel channel;
     if (_naviHeight!=0) {
         self.frame = CGRectMake(0, _naviHeight, screenW, screenH - _naviHeight);
     }else{
-        float statusBarH = [UIApplication sharedApplication].statusBarFrame.size.height;
+        CGRect statusBarRect = [WADemoUtil statusBarFrame];
+        float statusBarH = statusBarRect.size.width > statusBarRect.size.height ? statusBarRect.size.height : statusBarRect.size.width;
         float naviBarH = 0;
         if (_viewController.navigationController) {
             naviBarH = _viewController.navigationController.navigationBar.bounds.size.height;

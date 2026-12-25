@@ -13,35 +13,11 @@
 		3651BAF71DFFE0D7002B955C /* WADemoSendEventView.m in Sources */ = {isa = PBXBuildFile; fileRef = 3651BAF31DFFE0D6002B955C /* WADemoSendEventView.m */; };
 		36F6FBB31CD3092800EB0DBC /* WADemoPayView.m in Sources */ = {isa = PBXBuildFile; fileRef = 36F6FBB21CD3092800EB0DBC /* WADemoPayView.m */; };
 		36FEA53B1D990322000B300D /* WADemoCNMainUI.m in Sources */ = {isa = PBXBuildFile; fileRef = 36FEA53A1D990322000B300D /* WADemoCNMainUI.m */; };
-		7FA55E781D332BC400341D7A /* WADemoInvite.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FA55E771D332BC400341D7A /* WADemoInvite.m */; };
-		7FA55E7B1D33310E00341D7A /* WADemoVKInviteView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FA55E7A1D33310E00341D7A /* WADemoVKInviteView.m */; };
-		7FA55E7E1D333F8800341D7A /* WADemoVKFriendList.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FA55E7D1D333F8800341D7A /* WADemoVKFriendList.m */; };
-		7FA55E8B1D338C1000341D7A /* WADemoGroupCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FA55E8A1D338C1000341D7A /* WADemoGroupCell.m */; };
-		7FA55E8E1D338EC300341D7A /* WADemoGroups.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FA55E8D1D338EC300341D7A /* WADemoGroups.m */; };
-		7FAF3DBB1D3CC67000CC9A48 /* WADemoGiftView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FAF3DBA1D3CC67000CC9A48 /* WADemoGiftView.m */; };
-		7FAF3DBE1D3CCBBD00CC9A48 /* WADemoVKGiftView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FAF3DBD1D3CCBBD00CC9A48 /* WADemoVKGiftView.m */; };
 		7FC4E2BA1C8EEE7C0075FC7D /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E2B91C8EEE7C0075FC7D /* main.m */; };
 		7FC4E2C31C8EEE7C0075FC7D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7FC4E2C11C8EEE7C0075FC7D /* Main.storyboard */; };
 		7FC4E2C51C8EEE7C0075FC7D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7FC4E2C41C8EEE7C0075FC7D /* Assets.xcassets */; };
 		7FC4E2C81C8EEE7C0075FC7D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7FC4E2C61C8EEE7C0075FC7D /* LaunchScreen.storyboard */; };
-		7FC4E3381C8EEF3F0075FC7D /* WADemoAccountManagement.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E2DF1C8EEF3F0075FC7D /* WADemoAccountManagement.m */; };
-		7FC4E3391C8EEF3F0075FC7D /* WADemoAccountSwitch.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E2E11C8EEF3F0075FC7D /* WADemoAccountSwitch.m */; };
-		7FC4E33A1C8EEF3F0075FC7D /* WADemoBindingAccountList.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E2E31C8EEF3F0075FC7D /* WADemoBindingAccountList.m */; };
-		7FC4E3441C8EEF3F0075FC7D /* WADemoHotUpdateView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E2F71C8EEF3F0075FC7D /* WADemoHotUpdateView.m */; };
-		7FC4E3451C8EEF3F0075FC7D /* WADemoIapView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E2FA1C8EEF3F0075FC7D /* WADemoIapView.m */; };
 		7FC4E3461C8EEF3F0075FC7D /* WADemoProductList.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E2FC1C8EEF3F0075FC7D /* WADemoProductList.m */; };
-		7FC4E3471C8EEF3F0075FC7D /* WADemoLoginUI.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E2FF1C8EEF3F0075FC7D /* WADemoLoginUI.m */; };
-		7FC4E3481C8EEF3F0075FC7D /* WADemoFriendInGameTV.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E3041C8EEF3F0075FC7D /* WADemoFriendInGameTV.m */; };
-		7FC4E3491C8EEF3F0075FC7D /* WADemoFriendListForSendingAsking.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E3071C8EEF3F0075FC7D /* WADemoFriendListForSendingAsking.m */; };
-		7FC4E34A1C8EEF3F0075FC7D /* WADemoGiftList.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E3091C8EEF3F0075FC7D /* WADemoGiftList.m */; };
-		7FC4E34B1C8EEF3F0075FC7D /* WADemoGiftListTVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E30B1C8EEF3F0075FC7D /* WADemoGiftListTVC.m */; };
-		7FC4E34C1C8EEF3F0075FC7D /* WADemoGiftListView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E30D1C8EEF3F0075FC7D /* WADemoGiftListView.m */; };
-		7FC4E34D1C8EEF3F0075FC7D /* WADemoGiftBoxTV.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E3101C8EEF3F0075FC7D /* WADemoGiftBoxTV.m */; };
-		7FC4E34E1C8EEF3F0075FC7D /* WADemoGiftRequestView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E3121C8EEF3F0075FC7D /* WADemoGiftRequestView.m */; };
-		7FC4E3501C8EEF3F0075FC7D /* WADemoFBGiftView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E3161C8EEF3F0075FC7D /* WADemoFBGiftView.m */; };
-		7FC4E3511C8EEF3F0075FC7D /* WADemoFBInviteView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E3191C8EEF3F0075FC7D /* WADemoFBInviteView.m */; };
-		7FC4E3521C8EEF3F0075FC7D /* WADemoFriendListTV.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E31B1C8EEF3F0075FC7D /* WADemoFriendListTV.m */; };
-		7FC4E3531C8EEF3F0075FC7D /* WADemoFBShareView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E31E1C8EEF3F0075FC7D /* WADemoFBShareView.m */; };
 		7FC4E3551C8EEF3F0075FC7D /* WADemoAlertView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E3221C8EEF3F0075FC7D /* WADemoAlertView.m */; };
 		7FC4E3561C8EEF3F0075FC7D /* WADemoButtonMain.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E3241C8EEF3F0075FC7D /* WADemoButtonMain.m */; };
 		7FC4E3571C8EEF3F0075FC7D /* WADemoButtonSwitch.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FC4E3261C8EEF3F0075FC7D /* WADemoButtonSwitch.m */; };
@@ -57,6 +33,7 @@
 		B20B9F03234DB83200592386 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B20B9F02234DB83200592386 /* WebKit.framework */; };
 		B29A5140245A77D800631BF9 /* libresolv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = B29A513F245A77D800631BF9 /* libresolv.tbd */; };
 		D2212C047AECFE9B72434FE7 /* libPods-WADemocn.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 874D6C94927E99E70313BB7A /* libPods-WADemocn.a */; };
+		F0A1B2C3D4E5F60718293B01 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = F0A1B2C3D4E5F60718293B02 /* SceneDelegate.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -86,20 +63,6 @@
 		7F558AAF1CB609A3001E1A2A /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Main.strings; sourceTree = "<group>"; };
 		7F558AB01CB609A3001E1A2A /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
 		7F558AB11CB609A4001E1A2A /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
-		7FA55E761D332BC400341D7A /* WADemoInvite.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoInvite.h; sourceTree = "<group>"; };
-		7FA55E771D332BC400341D7A /* WADemoInvite.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoInvite.m; sourceTree = "<group>"; };
-		7FA55E791D33310E00341D7A /* WADemoVKInviteView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoVKInviteView.h; sourceTree = "<group>"; };
-		7FA55E7A1D33310E00341D7A /* WADemoVKInviteView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoVKInviteView.m; sourceTree = "<group>"; };
-		7FA55E7C1D333F8800341D7A /* WADemoVKFriendList.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoVKFriendList.h; sourceTree = "<group>"; };
-		7FA55E7D1D333F8800341D7A /* WADemoVKFriendList.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoVKFriendList.m; sourceTree = "<group>"; };
-		7FA55E891D338C1000341D7A /* WADemoGroupCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoGroupCell.h; sourceTree = "<group>"; };
-		7FA55E8A1D338C1000341D7A /* WADemoGroupCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoGroupCell.m; sourceTree = "<group>"; };
-		7FA55E8C1D338EC300341D7A /* WADemoGroups.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoGroups.h; sourceTree = "<group>"; };
-		7FA55E8D1D338EC300341D7A /* WADemoGroups.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoGroups.m; sourceTree = "<group>"; };
-		7FAF3DB91D3CC67000CC9A48 /* WADemoGiftView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoGiftView.h; sourceTree = "<group>"; };
-		7FAF3DBA1D3CC67000CC9A48 /* WADemoGiftView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoGiftView.m; sourceTree = "<group>"; };
-		7FAF3DBC1D3CCBBD00CC9A48 /* WADemoVKGiftView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoVKGiftView.h; sourceTree = "<group>"; };
-		7FAF3DBD1D3CCBBD00CC9A48 /* WADemoVKGiftView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoVKGiftView.m; sourceTree = "<group>"; };
 		7FC4E2B51C8EEE7C0075FC7D /* WADemocn.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WADemocn.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7FC4E2B91C8EEE7C0075FC7D /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		7FC4E2C21C8EEE7C0075FC7D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
@@ -107,43 +70,9 @@
 		7FC4E2C71C8EEE7C0075FC7D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		7FC4E2C91C8EEE7C0075FC7D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7FC4E2CE1C8EEE7C0075FC7D /* WADemocn.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WADemocn.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		7FC4E2DE1C8EEF3F0075FC7D /* WADemoAccountManagement.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoAccountManagement.h; sourceTree = "<group>"; };
-		7FC4E2DF1C8EEF3F0075FC7D /* WADemoAccountManagement.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoAccountManagement.m; sourceTree = "<group>"; };
-		7FC4E2E01C8EEF3F0075FC7D /* WADemoAccountSwitch.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoAccountSwitch.h; sourceTree = "<group>"; };
-		7FC4E2E11C8EEF3F0075FC7D /* WADemoAccountSwitch.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoAccountSwitch.m; sourceTree = "<group>"; };
-		7FC4E2E21C8EEF3F0075FC7D /* WADemoBindingAccountList.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoBindingAccountList.h; sourceTree = "<group>"; };
-		7FC4E2E31C8EEF3F0075FC7D /* WADemoBindingAccountList.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoBindingAccountList.m; sourceTree = "<group>"; };
 		7FC4E2F31C8EEF3F0075FC7D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		7FC4E2F61C8EEF3F0075FC7D /* WADemoHotUpdateView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoHotUpdateView.h; sourceTree = "<group>"; };
-		7FC4E2F71C8EEF3F0075FC7D /* WADemoHotUpdateView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoHotUpdateView.m; sourceTree = "<group>"; };
-		7FC4E2F91C8EEF3F0075FC7D /* WADemoIapView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoIapView.h; sourceTree = "<group>"; };
-		7FC4E2FA1C8EEF3F0075FC7D /* WADemoIapView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoIapView.m; sourceTree = "<group>"; };
 		7FC4E2FB1C8EEF3F0075FC7D /* WADemoProductList.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoProductList.h; sourceTree = "<group>"; };
 		7FC4E2FC1C8EEF3F0075FC7D /* WADemoProductList.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoProductList.m; sourceTree = "<group>"; };
-		7FC4E2FE1C8EEF3F0075FC7D /* WADemoLoginUI.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoLoginUI.h; sourceTree = "<group>"; };
-		7FC4E2FF1C8EEF3F0075FC7D /* WADemoLoginUI.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoLoginUI.m; sourceTree = "<group>"; };
-		7FC4E3031C8EEF3F0075FC7D /* WADemoFriendInGameTV.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoFriendInGameTV.h; sourceTree = "<group>"; };
-		7FC4E3041C8EEF3F0075FC7D /* WADemoFriendInGameTV.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoFriendInGameTV.m; sourceTree = "<group>"; };
-		7FC4E3061C8EEF3F0075FC7D /* WADemoFriendListForSendingAsking.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoFriendListForSendingAsking.h; sourceTree = "<group>"; };
-		7FC4E3071C8EEF3F0075FC7D /* WADemoFriendListForSendingAsking.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoFriendListForSendingAsking.m; sourceTree = "<group>"; };
-		7FC4E3081C8EEF3F0075FC7D /* WADemoGiftList.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoGiftList.h; sourceTree = "<group>"; };
-		7FC4E3091C8EEF3F0075FC7D /* WADemoGiftList.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoGiftList.m; sourceTree = "<group>"; };
-		7FC4E30A1C8EEF3F0075FC7D /* WADemoGiftListTVC.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoGiftListTVC.h; sourceTree = "<group>"; };
-		7FC4E30B1C8EEF3F0075FC7D /* WADemoGiftListTVC.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoGiftListTVC.m; sourceTree = "<group>"; };
-		7FC4E30C1C8EEF3F0075FC7D /* WADemoGiftListView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoGiftListView.h; sourceTree = "<group>"; };
-		7FC4E30D1C8EEF3F0075FC7D /* WADemoGiftListView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoGiftListView.m; sourceTree = "<group>"; };
-		7FC4E30F1C8EEF3F0075FC7D /* WADemoGiftBoxTV.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoGiftBoxTV.h; sourceTree = "<group>"; };
-		7FC4E3101C8EEF3F0075FC7D /* WADemoGiftBoxTV.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoGiftBoxTV.m; sourceTree = "<group>"; };
-		7FC4E3111C8EEF3F0075FC7D /* WADemoGiftRequestView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoGiftRequestView.h; sourceTree = "<group>"; };
-		7FC4E3121C8EEF3F0075FC7D /* WADemoGiftRequestView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoGiftRequestView.m; sourceTree = "<group>"; };
-		7FC4E3151C8EEF3F0075FC7D /* WADemoFBGiftView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoFBGiftView.h; sourceTree = "<group>"; };
-		7FC4E3161C8EEF3F0075FC7D /* WADemoFBGiftView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoFBGiftView.m; sourceTree = "<group>"; };
-		7FC4E3181C8EEF3F0075FC7D /* WADemoFBInviteView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoFBInviteView.h; sourceTree = "<group>"; };
-		7FC4E3191C8EEF3F0075FC7D /* WADemoFBInviteView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoFBInviteView.m; sourceTree = "<group>"; };
-		7FC4E31A1C8EEF3F0075FC7D /* WADemoFriendListTV.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoFriendListTV.h; sourceTree = "<group>"; };
-		7FC4E31B1C8EEF3F0075FC7D /* WADemoFriendListTV.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoFriendListTV.m; sourceTree = "<group>"; };
-		7FC4E31D1C8EEF3F0075FC7D /* WADemoFBShareView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoFBShareView.h; sourceTree = "<group>"; };
-		7FC4E31E1C8EEF3F0075FC7D /* WADemoFBShareView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoFBShareView.m; sourceTree = "<group>"; };
 		7FC4E3211C8EEF3F0075FC7D /* WADemoAlertView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoAlertView.h; sourceTree = "<group>"; };
 		7FC4E3221C8EEF3F0075FC7D /* WADemoAlertView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WADemoAlertView.m; sourceTree = "<group>"; };
 		7FC4E3231C8EEF3F0075FC7D /* WADemoButtonMain.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WADemoButtonMain.h; sourceTree = "<group>"; };
@@ -175,6 +104,8 @@
 		B29A513F245A77D800631BF9 /* libresolv.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libresolv.tbd; path = usr/lib/libresolv.tbd; sourceTree = SDKROOT; };
 		BC0E6C6410F928C58BFD6DD3 /* Pods-WADemocn.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WADemocn.release.xcconfig"; path = "Target Support Files/Pods-WADemocn/Pods-WADemocn.release.xcconfig"; sourceTree = "<group>"; };
 		E79530CF9DB6A8B21D6E8618 /* Pods-WADemocn.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WADemocn.debug.xcconfig"; path = "Target Support Files/Pods-WADemocn/Pods-WADemocn.debug.xcconfig"; sourceTree = "<group>"; };
+		F0A1B2C3D4E5F60718293B02 /* SceneDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		F0A1B2C3D4E5F60718293B03 /* SceneDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -248,16 +179,14 @@
 				B20B9F06234DD28C00592386 /* WADemocn.entitlements */,
 				3651BAEB1DFFE0D6002B955C /* AppTracking */,
 				36F6FBB01CD3092800EB0DBC /* Pay */,
-				7FC4E2DD1C8EEF3F0075FC7D /* AccountManagement  */,
 				7FC4E2F31C8EEF3F0075FC7D /* Assets.xcassets */,
 				7FC4E2F81C8EEF3F0075FC7D /* InAppPurchase */,
-				7FC4E2F51C8EEF3F0075FC7D /* HotUpdate */,
-				7FC4E2FD1C8EEF3F0075FC7D /* Login */,
-				7FC4E3001C8EEF3F0075FC7D /* SocialSupport */,
 				7FC4E3201C8EEF3F0075FC7D /* UICommon */,
 				7FC4E32F1C8EEF3F0075FC7D /* Util */,
 				7FC4E3321C8EEF3F0075FC7D /* WADemoAppDelegate.h */,
 				7FC4E3331C8EEF3F0075FC7D /* WADemoAppDelegate.m */,
+				F0A1B2C3D4E5F60718293B03 /* SceneDelegate.h */,
+				F0A1B2C3D4E5F60718293B02 /* SceneDelegate.m */,
 				7FC4E3361C8EEF3F0075FC7D /* WADemoViewController.h */,
 				7FC4E3371C8EEF3F0075FC7D /* WADemoViewController.m */,
 				7FC4E2C11C8EEE7C0075FC7D /* Main.storyboard */,
@@ -280,137 +209,13 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
-		7FC4E2DD1C8EEF3F0075FC7D /* AccountManagement  */ = {
-			isa = PBXGroup;
-			children = (
-				7FC4E2DE1C8EEF3F0075FC7D /* WADemoAccountManagement.h */,
-				7FC4E2DF1C8EEF3F0075FC7D /* WADemoAccountManagement.m */,
-				7FC4E2E01C8EEF3F0075FC7D /* WADemoAccountSwitch.h */,
-				7FC4E2E11C8EEF3F0075FC7D /* WADemoAccountSwitch.m */,
-				7FC4E2E21C8EEF3F0075FC7D /* WADemoBindingAccountList.h */,
-				7FC4E2E31C8EEF3F0075FC7D /* WADemoBindingAccountList.m */,
-			);
-			path = "AccountManagement ";
-			sourceTree = "<group>";
-		};
-		7FC4E2F51C8EEF3F0075FC7D /* HotUpdate */ = {
-			isa = PBXGroup;
-			children = (
-				7FC4E2F61C8EEF3F0075FC7D /* WADemoHotUpdateView.h */,
-				7FC4E2F71C8EEF3F0075FC7D /* WADemoHotUpdateView.m */,
-			);
-			path = HotUpdate;
-			sourceTree = "<group>";
-		};
 		7FC4E2F81C8EEF3F0075FC7D /* InAppPurchase */ = {
 			isa = PBXGroup;
 			children = (
-				7FC4E2F91C8EEF3F0075FC7D /* WADemoIapView.h */,
-				7FC4E2FA1C8EEF3F0075FC7D /* WADemoIapView.m */,
 				7FC4E2FB1C8EEF3F0075FC7D /* WADemoProductList.h */,
 				7FC4E2FC1C8EEF3F0075FC7D /* WADemoProductList.m */,
 			);
 			path = InAppPurchase;
-			sourceTree = "<group>";
-		};
-		7FC4E2FD1C8EEF3F0075FC7D /* Login */ = {
-			isa = PBXGroup;
-			children = (
-				7FC4E2FE1C8EEF3F0075FC7D /* WADemoLoginUI.h */,
-				7FC4E2FF1C8EEF3F0075FC7D /* WADemoLoginUI.m */,
-			);
-			path = Login;
-			sourceTree = "<group>";
-		};
-		7FC4E3001C8EEF3F0075FC7D /* SocialSupport */ = {
-			isa = PBXGroup;
-			children = (
-				7FC4E3011C8EEF3F0075FC7D /* Gift */,
-				7FC4E3171C8EEF3F0075FC7D /* Invite */,
-				7FC4E31C1C8EEF3F0075FC7D /* Share */,
-			);
-			path = SocialSupport;
-			sourceTree = "<group>";
-		};
-		7FC4E3011C8EEF3F0075FC7D /* Gift */ = {
-			isa = PBXGroup;
-			children = (
-				7FC4E3021C8EEF3F0075FC7D /* FriendsInGame */,
-				7FC4E3051C8EEF3F0075FC7D /* Gift(Send_Ask) */,
-				7FC4E30E1C8EEF3F0075FC7D /* GiftBox */,
-				7FC4E3151C8EEF3F0075FC7D /* WADemoFBGiftView.h */,
-				7FC4E3161C8EEF3F0075FC7D /* WADemoFBGiftView.m */,
-				7FAF3DB91D3CC67000CC9A48 /* WADemoGiftView.h */,
-				7FAF3DBA1D3CC67000CC9A48 /* WADemoGiftView.m */,
-				7FAF3DBC1D3CCBBD00CC9A48 /* WADemoVKGiftView.h */,
-				7FAF3DBD1D3CCBBD00CC9A48 /* WADemoVKGiftView.m */,
-			);
-			path = Gift;
-			sourceTree = "<group>";
-		};
-		7FC4E3021C8EEF3F0075FC7D /* FriendsInGame */ = {
-			isa = PBXGroup;
-			children = (
-				7FC4E3031C8EEF3F0075FC7D /* WADemoFriendInGameTV.h */,
-				7FC4E3041C8EEF3F0075FC7D /* WADemoFriendInGameTV.m */,
-			);
-			path = FriendsInGame;
-			sourceTree = "<group>";
-		};
-		7FC4E3051C8EEF3F0075FC7D /* Gift(Send_Ask) */ = {
-			isa = PBXGroup;
-			children = (
-				7FC4E3061C8EEF3F0075FC7D /* WADemoFriendListForSendingAsking.h */,
-				7FC4E3071C8EEF3F0075FC7D /* WADemoFriendListForSendingAsking.m */,
-				7FC4E3081C8EEF3F0075FC7D /* WADemoGiftList.h */,
-				7FC4E3091C8EEF3F0075FC7D /* WADemoGiftList.m */,
-				7FC4E30A1C8EEF3F0075FC7D /* WADemoGiftListTVC.h */,
-				7FC4E30B1C8EEF3F0075FC7D /* WADemoGiftListTVC.m */,
-				7FC4E30C1C8EEF3F0075FC7D /* WADemoGiftListView.h */,
-				7FC4E30D1C8EEF3F0075FC7D /* WADemoGiftListView.m */,
-			);
-			path = "Gift(Send_Ask)";
-			sourceTree = "<group>";
-		};
-		7FC4E30E1C8EEF3F0075FC7D /* GiftBox */ = {
-			isa = PBXGroup;
-			children = (
-				7FC4E30F1C8EEF3F0075FC7D /* WADemoGiftBoxTV.h */,
-				7FC4E3101C8EEF3F0075FC7D /* WADemoGiftBoxTV.m */,
-				7FC4E3111C8EEF3F0075FC7D /* WADemoGiftRequestView.h */,
-				7FC4E3121C8EEF3F0075FC7D /* WADemoGiftRequestView.m */,
-			);
-			path = GiftBox;
-			sourceTree = "<group>";
-		};
-		7FC4E3171C8EEF3F0075FC7D /* Invite */ = {
-			isa = PBXGroup;
-			children = (
-				7FA55E891D338C1000341D7A /* WADemoGroupCell.h */,
-				7FA55E8A1D338C1000341D7A /* WADemoGroupCell.m */,
-				7FC4E3181C8EEF3F0075FC7D /* WADemoFBInviteView.h */,
-				7FC4E3191C8EEF3F0075FC7D /* WADemoFBInviteView.m */,
-				7FC4E31A1C8EEF3F0075FC7D /* WADemoFriendListTV.h */,
-				7FC4E31B1C8EEF3F0075FC7D /* WADemoFriendListTV.m */,
-				7FA55E761D332BC400341D7A /* WADemoInvite.h */,
-				7FA55E771D332BC400341D7A /* WADemoInvite.m */,
-				7FA55E791D33310E00341D7A /* WADemoVKInviteView.h */,
-				7FA55E7A1D33310E00341D7A /* WADemoVKInviteView.m */,
-				7FA55E7C1D333F8800341D7A /* WADemoVKFriendList.h */,
-				7FA55E7D1D333F8800341D7A /* WADemoVKFriendList.m */,
-				7FA55E8C1D338EC300341D7A /* WADemoGroups.h */,
-				7FA55E8D1D338EC300341D7A /* WADemoGroups.m */,
-			);
-			path = Invite;
-			sourceTree = "<group>";
-		};
-		7FC4E31C1C8EEF3F0075FC7D /* Share */ = {
-			isa = PBXGroup;
-			children = (
-				7FC4E31D1C8EEF3F0075FC7D /* WADemoFBShareView.h */,
-				7FC4E31E1C8EEF3F0075FC7D /* WADemoFBShareView.m */,
-			);
-			path = Share;
 			sourceTree = "<group>";
 		};
 		7FC4E3201C8EEF3F0075FC7D /* UICommon */ = {
@@ -584,21 +389,24 @@
 				"${PODS_ROOT}/Target Support Files/Pods-WADemocn/Pods-WADemocn-resources.sh",
 				"${PODS_ROOT}/WAAiHelpImpl_CN/config/wa_sdk_impl_config_aihelp.xml",
 				"${PODS_ROOT}/WAAiHelpImpl_CN/res/AIHelpSupportSDK.bundle",
-				"${PODS_ROOT}/WAApImpl_CN/config/wa_sdk_impl_config_apple.xml",
-				"${PODS_ROOT}/WAApwImpl_CN/config/wa_sdk_impl_config_apw.xml",
+				"${PODS_ROOT}/WAApV2Impl_CN/config/wa_sdk_impl_config_apple.xml",
+				"${PODS_ROOT}/WAGhgpImpl_CN/config/wa_sdk_impl_config_ghgp.xml",
 				"${PODS_ROOT}/WAQQImpl_CN/config/wa_sdk_impl_config_qq.xml",
 				"${PODS_ROOT}/WAQQImpl_CN/bundle/TencentOpenApi_IOS_Bundle.bundle",
 				"${PODS_ROOT}/WASdkImpl_CN/config/wa_sdk_impl_config_winga.xml",
 				"${PODS_ROOT}/WASdkImpl_CN/bundle/WASDK-Resource.bundle",
 				"${PODS_ROOT}/WASdkImpl_CN/localizable/base.plist",
+				"${PODS_ROOT}/WASdkImpl_CN/localizable/de.plist",
 				"${PODS_ROOT}/WASdkImpl_CN/localizable/en.plist",
 				"${PODS_ROOT}/WASdkImpl_CN/localizable/es.plist",
-				"${PODS_ROOT}/WASdkImpl_CN/localizable/pt-BR.plist",
+				"${PODS_ROOT}/WASdkImpl_CN/localizable/id.plist",
+				"${PODS_ROOT}/WASdkImpl_CN/localizable/pt.plist",
 				"${PODS_ROOT}/WASdkImpl_CN/localizable/ru.plist",
+				"${PODS_ROOT}/WASdkImpl_CN/localizable/th.plist",
 				"${PODS_ROOT}/WASdkImpl_CN/localizable/zh-Hans.plist",
+				"${PODS_ROOT}/WASdkImpl_CN/localizable/zh-Hant.plist",
 				"${PODS_ROOT}/WASdkIntf_CN/config/wa_sdk.plist",
 				"${PODS_ROOT}/WASdkIntf_CN/config/wa_sdk_track_config.plist",
-				"${PODS_ROOT}/WAWebPayImpl_CN/config/wa_sdk_impl_config_webpay.xml",
 				"${PODS_ROOT}/WAWechatImpl_CN/config/wa_sdk_impl_config_wechat.xml",
 			);
 			name = "[CP] Copy Pods Resources";
@@ -606,20 +414,23 @@
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/wa_sdk_impl_config_aihelp.xml",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/AIHelpSupportSDK.bundle",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/wa_sdk_impl_config_apple.xml",
-				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/wa_sdk_impl_config_apw.xml",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/wa_sdk_impl_config_ghgp.xml",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/wa_sdk_impl_config_qq.xml",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/TencentOpenApi_IOS_Bundle.bundle",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/wa_sdk_impl_config_winga.xml",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/WASDK-Resource.bundle",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/base.plist",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/de.plist",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/en.plist",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/es.plist",
-				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/pt-BR.plist",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/id.plist",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/pt.plist",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/ru.plist",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/th.plist",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/zh-Hans.plist",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/zh-Hant.plist",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/wa_sdk.plist",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/wa_sdk_track_config.plist",
-				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/wa_sdk_impl_config_webpay.xml",
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/wa_sdk_impl_config_wechat.xml",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -674,31 +485,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7FC4E3461C8EEF3F0075FC7D /* WADemoProductList.m in Sources */,
 				36FEA53B1D990322000B300D /* WADemoCNMainUI.m in Sources */,
-				7FA55E8E1D338EC300341D7A /* WADemoGroups.m in Sources */,
 				7FC4E35A1C8EEF3F0075FC7D /* WADemoNaviView.m in Sources */,
 				3651BAF61DFFE0D7002B955C /* WADemoEventParam.m in Sources */,
-				7FC4E3481C8EEF3F0075FC7D /* WADemoFriendInGameTV.m in Sources */,
 				7FC4E2BA1C8EEE7C0075FC7D /* main.m in Sources */,
-				7FAF3DBE1D3CCBBD00CC9A48 /* WADemoVKGiftView.m in Sources */,
-				7FA55E781D332BC400341D7A /* WADemoInvite.m in Sources */,
 				3651BAF71DFFE0D7002B955C /* WADemoSendEventView.m in Sources */,
-				7FC4E3491C8EEF3F0075FC7D /* WADemoFriendListForSendingAsking.m in Sources */,
-				7FC4E3501C8EEF3F0075FC7D /* WADemoFBGiftView.m in Sources */,
-				7FAF3DBB1D3CC67000CC9A48 /* WADemoGiftView.m in Sources */,
-				7FC4E3461C8EEF3F0075FC7D /* WADemoProductList.m in Sources */,
-				7FC4E3531C8EEF3F0075FC7D /* WADemoFBShareView.m in Sources */,
-				7FC4E3381C8EEF3F0075FC7D /* WADemoAccountManagement.m in Sources */,
 				7FC4E3571C8EEF3F0075FC7D /* WADemoButtonSwitch.m in Sources */,
 				3651BAF41DFFE0D6002B955C /* WADemoAppTrackingView.m in Sources */,
-				7FC4E34B1C8EEF3F0075FC7D /* WADemoGiftListTVC.m in Sources */,
-				7FC4E34C1C8EEF3F0075FC7D /* WADemoGiftListView.m in Sources */,
-				7FA55E7B1D33310E00341D7A /* WADemoVKInviteView.m in Sources */,
-				7FA55E8B1D338C1000341D7A /* WADemoGroupCell.m in Sources */,
-				7FA55E7E1D333F8800341D7A /* WADemoVKFriendList.m in Sources */,
 				7FC4E3551C8EEF3F0075FC7D /* WADemoAlertView.m in Sources */,
-				7FC4E3471C8EEF3F0075FC7D /* WADemoLoginUI.m in Sources */,
-				7FC4E34E1C8EEF3F0075FC7D /* WADemoGiftRequestView.m in Sources */,
 				7FC4E35C1C8EEF3F0075FC7D /* WADemoUtil.m in Sources */,
 				36F6FBB31CD3092800EB0DBC /* WADemoPayView.m in Sources */,
 				7FC4E3581C8EEF3F0075FC7D /* WADemoListTableView.m in Sources */,
@@ -707,14 +502,7 @@
 				7FC4E35F1C8EEF3F0075FC7D /* WADemoViewController.m in Sources */,
 				7FC4E3591C8EEF3F0075FC7D /* WADemoMaskLayer.m in Sources */,
 				7FC4E35D1C8EEF3F0075FC7D /* WADemoAppDelegate.m in Sources */,
-				7FC4E3451C8EEF3F0075FC7D /* WADemoIapView.m in Sources */,
-				7FC4E3521C8EEF3F0075FC7D /* WADemoFriendListTV.m in Sources */,
-				7FC4E34D1C8EEF3F0075FC7D /* WADemoGiftBoxTV.m in Sources */,
-				7FC4E33A1C8EEF3F0075FC7D /* WADemoBindingAccountList.m in Sources */,
-				7FC4E3391C8EEF3F0075FC7D /* WADemoAccountSwitch.m in Sources */,
-				7FC4E3511C8EEF3F0075FC7D /* WADemoFBInviteView.m in Sources */,
-				7FC4E3441C8EEF3F0075FC7D /* WADemoHotUpdateView.m in Sources */,
-				7FC4E34A1C8EEF3F0075FC7D /* WADemoGiftList.m in Sources */,
+				F0A1B2C3D4E5F60718293B01 /* SceneDelegate.m in Sources */,
 				7FC4E3561C8EEF3F0075FC7D /* WADemoButtonMain.m in Sources */,
 				3651BAF51DFFE0D7002B955C /* WADemoEventData.m in Sources */,
 			);
@@ -889,7 +677,7 @@
 				CODE_SIGN_ENTITLEMENTS = WADemocn/WADemocn.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 20220711001;
+				CURRENT_PROJECT_VERSION = 20271225001;
 				DEVELOPMENT_TEAM = Y8Z2D47ET4;
 				ENABLE_BITCODE = NO;
 				EXCLUDED_ARCHS = "";
@@ -898,18 +686,14 @@
 					"$(PROJECT_DIR)/wasdk/ap/frameworks",
 					"$(PROJECT_DIR)/wasdk/wa/frameworks",
 					"$(PROJECT_DIR)/wasdk/webpay/frameworks",
-					"$(PROJECT_DIR)/wasdk/wechat/frameworks",
 					"$(PROJECT_DIR)/wasdk",
 				);
 				INFOPLIST_FILE = WADemocn/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/wasdk/wechat/frameworks",
-				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				MACH_O_TYPE = mh_execute;
-				MARKETING_VERSION = 2.9.1;
+				MARKETING_VERSION = 3.0.0;
 				OTHER_LDFLAGS = "$(inherited)";
 				PRODUCT_BUNDLE_IDENTIFIER = com.wing.sdkcn;
 				PRODUCT_NAME = WADemocn;
@@ -925,7 +709,7 @@
 				CODE_SIGN_ENTITLEMENTS = WADemocn/WADemocn.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 20220711001;
+				CURRENT_PROJECT_VERSION = 20271225001;
 				DEVELOPMENT_TEAM = Y8Z2D47ET4;
 				ENABLE_BITCODE = NO;
 				EXCLUDED_ARCHS = "";
@@ -934,18 +718,14 @@
 					"$(PROJECT_DIR)/wasdk/ap/frameworks",
 					"$(PROJECT_DIR)/wasdk/wa/frameworks",
 					"$(PROJECT_DIR)/wasdk/webpay/frameworks",
-					"$(PROJECT_DIR)/wasdk/wechat/frameworks",
 					"$(PROJECT_DIR)/wasdk",
 				);
 				INFOPLIST_FILE = WADemocn/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/wasdk/wechat/frameworks",
-				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				MACH_O_TYPE = mh_execute;
-				MARKETING_VERSION = 2.9.1;
+				MARKETING_VERSION = 3.0.0;
 				ONLY_ACTIVE_ARCH = YES;
 				OTHER_LDFLAGS = "$(inherited)";
 				PRODUCT_BUNDLE_IDENTIFIER = com.wing.sdkcn;

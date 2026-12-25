@@ -1,0 +1,10 @@
+framework module WAApV2Impl {
+  umbrella header "WAApV2Impl.h"
+  export *
+
+  module * { export * }
+}
+
+module WAApV2Impl.Swift {
+  header "WAApV2Impl-Swift.h"
+}
